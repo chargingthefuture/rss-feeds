@@ -1,0 +1,800 @@
+{
+  "slug": "filmcrux",
+  "name": "filmcrux",
+  "channelUrl": "https://www.youtube.com/@FILMCRUX",
+  "collectedAt": "2026-11-28",
+  "cutoff": "2024-09-01",
+  "videos": [
+    {
+      "id": "Z7hmXj8PxA4",
+      "title": "Mindblowing New Tools for Filmmakers",
+      "date": "2026-11-22",
+      "approximateDate": true,
+      "duration": 457
+    },
+    {
+      "id": "mPSQ-LNCdtg",
+      "title": "13 Unique AI Filmmaking Hacks Using Genspark",
+      "date": "2026-10-29",
+      "approximateDate": true,
+      "duration": 471
+    },
+    {
+      "id": "PzOH1v5GaW0",
+      "title": "Kling AI 4.0 Tutorial | How to Make Cinematic AI Videos",
+      "date": "2026-10-29",
+      "approximateDate": true,
+      "duration": 235
+    },
+    {
+      "id": "N7zNpH9bbSI",
+      "title": "We Made a Greek Mythology Death Metal Music Video with Freebeat",
+      "date": "2026-09-29",
+      "approximateDate": true,
+      "duration": 257
+    },
+    {
+      "id": "S981-dFZV_I",
+      "title": "How to Make Your Own AI Film Crew",
+      "date": "2026-09-29",
+      "approximateDate": true,
+      "duration": 399
+    },
+    {
+      "id": "-2a7p8BwwMs",
+      "title": "13 Creative AI Hacks for Filmmakers (Using Genspark)",
+      "date": "2026-08-29",
+      "approximateDate": true,
+      "duration": 286
+    },
+    {
+      "id": "6inqfFTqTSI",
+      "title": "10 Grams | A Private Eye Story",
+      "date": "2026-08-29",
+      "approximateDate": true,
+      "duration": 320
+    },
+    {
+      "id": "PT075ghkIKQ",
+      "title": "No Up, No Down",
+      "date": "2026-08-29",
+      "approximateDate": true,
+      "duration": 226
+    },
+    {
+      "id": "SLgBrS8MO2I",
+      "title": "How To Do VFX with AI (OpenArt Tutorial)",
+      "date": "2026-08-29",
+      "approximateDate": true,
+      "duration": 395
+    },
+    {
+      "id": "YHcXrKiZvpc",
+      "title": "AIR BORN | A Cinematic AI Action Short Film - CapCut CRE[AI]TE",
+      "date": "2026-07-29",
+      "approximateDate": true,
+      "duration": 171
+    },
+    {
+      "id": "04ukGcE11kM",
+      "title": "A Most Elegant Crime | Dreamina Octo AI Anime",
+      "date": "2026-06-29",
+      "approximateDate": true,
+      "duration": 328
+    },
+    {
+      "id": "2wnYWzE72Fc",
+      "title": "How to Make Cinematic Film Music with AI - That Actually Sounds Good | ACE Studio",
+      "date": "2026-06-29",
+      "approximateDate": true,
+      "duration": 522
+    },
+    {
+      "id": "pQGQ9ZTjAKI",
+      "title": "13 Genspark AI Tricks That Save Filmmakers Hours",
+      "date": "2026-06-29",
+      "approximateDate": true,
+      "duration": 300
+    },
+    {
+      "id": "Zt0-2pJAdkY",
+      "title": "Seedance 2.0 in Lovart: 13 AI Filmmaking Tips That Feel Like Cheating",
+      "date": "2026-05-29",
+      "approximateDate": true,
+      "duration": 434
+    },
+    {
+      "id": "E7OlPE_LTf0",
+      "title": "How to Make an AI Horror Film in TapNow AI (Full Tutorial)",
+      "date": "2026-04-29",
+      "approximateDate": true,
+      "duration": 556
+    },
+    {
+      "id": "gQcEPEetEI0",
+      "title": "HELLO THERE | TapNow AI Horror Short Film",
+      "date": "2026-04-29",
+      "approximateDate": true,
+      "duration": 139
+    },
+    {
+      "id": "L7Zu3uvvnwA",
+      "title": "Genspark AI Workspace 4.0: 13 Best AI Workflows for Creators",
+      "date": "2026-04-29",
+      "approximateDate": true,
+      "duration": 311
+    },
+    {
+      "id": "9gOzsINOG0A",
+      "title": "DRACUS | Kling 3.0 AI Short Film",
+      "date": "2026-03-29",
+      "approximateDate": true,
+      "duration": 120
+    },
+    {
+      "id": "9SD1l8a0uAY",
+      "title": "How to Make AI Music Videos in 2026 (AI Music Video Generator) - VidMuse Tutorial",
+      "date": "2026-03-29",
+      "approximateDate": true,
+      "duration": 286
+    },
+    {
+      "id": "c8huoAtXGew",
+      "title": "Kling 3.0 Full Tutorial | How to Make Cinematic AI Short Films",
+      "date": "2026-03-29",
+      "approximateDate": true,
+      "duration": 277
+    },
+    {
+      "id": "ELCHTlzDsGQ",
+      "title": "Genspark AI Workspace: 13 Best Use Cases for Creators",
+      "date": "2026-03-01",
+      "approximateDate": true,
+      "duration": 353
+    },
+    {
+      "id": "Em6pM_MPNmc",
+      "title": "Kling O1 Tutorial: 13 Features & Tips for AI Video",
+      "date": "2026-01-29",
+      "approximateDate": true,
+      "duration": 320
+    },
+    {
+      "id": "sDHHAxW1mCo",
+      "title": "Overlap | AI Trailer",
+      "date": "2025-12-29",
+      "approximateDate": true,
+      "duration": 82
+    },
+    {
+      "id": "TVtr1WsBaEk",
+      "title": "Hailuo AI Tips & Techniques (2.3): How I Made OVERLAP — Cinematic Trailer",
+      "date": "2025-12-29",
+      "approximateDate": true,
+      "duration": 302
+    },
+    {
+      "id": "VDSPNSaD9ys",
+      "title": "FRONTIER | Space Western Sci-Fi Short Film (AI Trailer)",
+      "date": "2025-12-29",
+      "approximateDate": true,
+      "duration": 135
+    },
+    {
+      "id": "097AP7NYVtk",
+      "title": "How to Make the Best AI Short Film (with Vidu)",
+      "date": "2025-11-29",
+      "approximateDate": true,
+      "duration": 553
+    },
+    {
+      "id": "4udj0bH9Ouo",
+      "title": "DEADLINK | AI Anime Trailer",
+      "date": "2025-11-29",
+      "approximateDate": true,
+      "duration": 73
+    },
+    {
+      "id": "6ZZ0C46wwMQ",
+      "title": "Javelin | Supremacy (AI Short Film)",
+      "date": "2025-11-29",
+      "approximateDate": true,
+      "duration": 249
+    },
+    {
+      "id": "aMGHKc-SbSE",
+      "title": "How to Make AI Short Films (Hailuo Tutorial)",
+      "date": "2025-11-29",
+      "approximateDate": true,
+      "duration": 461
+    },
+    {
+      "id": "b_0GVsSIC6Q",
+      "title": "ANYWHEN | AI Short Film",
+      "date": "2025-11-29",
+      "approximateDate": true,
+      "duration": 83
+    },
+    {
+      "id": "ccrTIzq_LS4",
+      "title": "How to Make 3D Models with AI (Meshy Tutorial + Stunning Space VFX)",
+      "date": "2025-11-29",
+      "approximateDate": true,
+      "duration": 443
+    },
+    {
+      "id": "iNHNJXZ3Xs0",
+      "title": "The Sublime | AI 3D Models from Meshy",
+      "date": "2025-11-29",
+      "approximateDate": true,
+      "duration": 51
+    },
+    {
+      "id": "itCmXTTi4nA",
+      "title": "13 Innovative AI Video Features (with Vivago.AI)",
+      "date": "2025-11-29",
+      "approximateDate": true,
+      "duration": 272
+    },
+    {
+      "id": "KPIxDbubB4k",
+      "title": "13 Mindblowing AI Video Tips (Using Lovart)",
+      "date": "2025-11-29",
+      "approximateDate": true,
+      "duration": 454
+    },
+    {
+      "id": "o9YSi_D3lBY",
+      "title": "13 Mindblowing AI Video Tricks (Using PixVerse)",
+      "date": "2025-11-29",
+      "approximateDate": true,
+      "duration": 348
+    },
+    {
+      "id": "Qc3O8MsofVE",
+      "title": "How to Make Viral AI Videos (with Hailuo)",
+      "date": "2025-11-29",
+      "approximateDate": true,
+      "duration": 381
+    },
+    {
+      "id": "qcRClvTak0s",
+      "title": "Hades and Persephone | Olympus (AI Short Film)",
+      "date": "2025-11-29",
+      "approximateDate": true,
+      "duration": 217
+    },
+    {
+      "id": "QGRxNat1pMA",
+      "title": "How to Make Money as a Filmmaker (Ultimate Guide)",
+      "date": "2025-11-29",
+      "approximateDate": true,
+      "duration": 601
+    },
+    {
+      "id": "RzWDyoapY9E",
+      "title": "Make Fully Edited Videos with Just a Text Prompt (InVideo Tutorial)",
+      "date": "2025-11-29",
+      "approximateDate": true,
+      "duration": 272
+    },
+    {
+      "id": "sw3MagVKhlI",
+      "title": "Colossi AI Trailer | Hailuo",
+      "date": "2025-11-29",
+      "approximateDate": true,
+      "duration": 99
+    },
+    {
+      "id": "U-kj-nuq-Vs",
+      "title": "13 Mindblowing Video Editing Tricks (Using Descript)",
+      "date": "2025-11-29",
+      "approximateDate": true,
+      "duration": 354
+    },
+    {
+      "id": "VLO-jQ2VfRw",
+      "title": "13 Crucial Websites for Filmmakers",
+      "date": "2025-11-29",
+      "approximateDate": true,
+      "duration": 387
+    },
+    {
+      "id": "vZEG6MGzmDk",
+      "title": "How to Make Your Own Anime (Using Vidu AI)",
+      "date": "2025-11-29",
+      "approximateDate": true,
+      "duration": 358
+    },
+    {
+      "id": "yPZfhkILADw",
+      "title": "13 Mindblowing AI Video Tips (Using PixVerse)",
+      "date": "2025-11-29",
+      "approximateDate": true,
+      "duration": 283
+    },
+    {
+      "id": "-s7_B49zBeo",
+      "title": "Create AI Videos and Images for Free (LensGo)",
+      "date": "2024-11-29",
+      "approximateDate": true,
+      "duration": 209
+    },
+    {
+      "id": "7zLViytd9Ek",
+      "title": "Mindblowing AI Filmmaking Tutorial (with Luma Dream Machine)",
+      "date": "2024-11-29",
+      "approximateDate": true,
+      "duration": 335
+    },
+    {
+      "id": "CI-l_CDTfGE",
+      "title": "How to Easily Make AI Videos with Noisee",
+      "date": "2024-11-29",
+      "approximateDate": true,
+      "duration": 269
+    },
+    {
+      "id": "eJNTavkAmbQ",
+      "title": "13 AI Filmmaking Tips (Using Viva)",
+      "date": "2024-11-29",
+      "approximateDate": true,
+      "duration": 314
+    },
+    {
+      "id": "g_oArCjDMDs",
+      "title": "Devastatingly Easy Ways to Learn Filmmaking | Dianté Jenkins",
+      "date": "2024-11-29",
+      "approximateDate": true,
+      "duration": 4457
+    },
+    {
+      "id": "grhmDqrmmmw",
+      "title": "13 Tips to Make Killer AI Videos",
+      "date": "2024-11-29",
+      "approximateDate": true,
+      "duration": 349
+    },
+    {
+      "id": "k-6m5M9mk9c",
+      "title": "13 Mindblowing Video Editing Ideas (Using CapCut on Desktop)",
+      "date": "2024-11-29",
+      "approximateDate": true,
+      "duration": 426
+    },
+    {
+      "id": "N7worIqCLJw",
+      "title": "13 Mindblowing Tips for Content Creators (Using CapCut on Desktop)",
+      "date": "2024-11-29",
+      "approximateDate": true,
+      "duration": 301
+    },
+    {
+      "id": "QzTuWSIKYDE",
+      "title": "13 Mindblowing Video Editing Hacks (with CapCut on Desktop?)",
+      "date": "2024-11-29",
+      "approximateDate": true,
+      "duration": 310
+    },
+    {
+      "id": "r4TLoVXnkI4",
+      "title": "How to Make the Best AI Trailer in 48 Hours (Vidu)",
+      "date": "2024-11-29",
+      "approximateDate": true,
+      "duration": 419
+    },
+    {
+      "id": "rwiGpDoRfTM",
+      "title": "Are We Alone? | Space Trailer Made with AI Game Changer Meshy",
+      "date": "2024-11-29",
+      "approximateDate": true,
+      "duration": 85
+    },
+    {
+      "id": "x9e3cOmj7Bc",
+      "title": "13 Mindblowing Video Editing Tips (Using Movavi?)",
+      "date": "2024-11-29",
+      "approximateDate": true,
+      "duration": 314
+    },
+    {
+      "id": "xXUvWkJoDeA",
+      "title": "MANDELA | The Best AI Trailer",
+      "date": "2024-11-29",
+      "approximateDate": true,
+      "duration": 97
+    },
+    {
+      "id": "yo0e9v_Ylk4",
+      "title": "Eternal | AI Trailer",
+      "date": "2024-11-29",
+      "approximateDate": true,
+      "duration": 92
+    },
+    {
+      "id": "0VFbWgGOrzc",
+      "title": "Making The Creator | Oren Soffer",
+      "date": "2023-11-29",
+      "approximateDate": true,
+      "duration": 3799
+    },
+    {
+      "id": "2JDycP0st6Y",
+      "title": "Joker 2 DP Lawrence Sher Shares Filmmaking Secrets | Ep. 1",
+      "date": "2023-11-29",
+      "approximateDate": true,
+      "duration": 4213
+    },
+    {
+      "id": "8G1rPYpQZEQ",
+      "title": "He's Shot for Kendrick Lamar & Euphoria | Adam Newport-Berra",
+      "date": "2023-11-29",
+      "approximateDate": true,
+      "duration": 3938
+    },
+    {
+      "id": "aklxfXleNAY",
+      "title": "FILM CRUX Megabundle | Persephone",
+      "date": "2023-11-29",
+      "approximateDate": true,
+      "duration": 41
+    },
+    {
+      "id": "CUuZESo-BYY",
+      "title": "YouTube Secrets and Tips for Killer Videos | Josh Olufemii",
+      "date": "2023-11-29",
+      "approximateDate": true,
+      "duration": 4333
+    },
+    {
+      "id": "EdwgfRrgdFA",
+      "title": "Anime Inspired 2",
+      "date": "2023-11-29",
+      "approximateDate": true,
+      "duration": 76
+    },
+    {
+      "id": "Fe0-PvcQiVk",
+      "title": "13 Mindblowing Video Editing Tricks (with CapCut on Desktop)",
+      "date": "2023-11-29",
+      "approximateDate": true,
+      "duration": 258
+    },
+    {
+      "id": "gnWHHxr6TVs",
+      "title": "13 Mindblowing Video Editing Tips (with CapCut on Desktop?)",
+      "date": "2023-11-29",
+      "approximateDate": true,
+      "duration": 311
+    },
+    {
+      "id": "HQokUa9ZuXk",
+      "title": "Hannibal Director David Slade | Ep. 2",
+      "date": "2023-11-29",
+      "approximateDate": true,
+      "duration": 5250
+    },
+    {
+      "id": "KdJ9JsDBpYg",
+      "title": "How to Make Money Filmmaking | Lion El Aton",
+      "date": "2023-11-29",
+      "approximateDate": true,
+      "duration": 5090
+    },
+    {
+      "id": "lA5oZsi_Kwc",
+      "title": "SOL KILLER | AI Trailer",
+      "date": "2023-11-29",
+      "approximateDate": true,
+      "duration": 91
+    },
+    {
+      "id": "N2r7rZDgNKA",
+      "title": "The Writer’s Journey | How to Write Great Stories | Christopher Vogler",
+      "date": "2023-11-29",
+      "approximateDate": true,
+      "duration": 4365
+    },
+    {
+      "id": "SWuH3UrMGrU",
+      "title": "FILM CRUX+ | Make Better Films",
+      "date": "2023-11-29",
+      "approximateDate": true,
+      "duration": 30
+    },
+    {
+      "id": "TwH4v1yQ6BM",
+      "title": "SINGULARITY 2 | Cinematic Sound Effects",
+      "date": "2023-11-29",
+      "approximateDate": true,
+      "duration": 55
+    },
+    {
+      "id": "WIA2y_-P2Rw",
+      "title": "Free Glitch Transitions Vol. 2 for Adobe Premiere Pro",
+      "date": "2023-11-29",
+      "approximateDate": true,
+      "duration": 42
+    },
+    {
+      "id": "z6ijigHxRfc",
+      "title": "How We Made This Insane AI Trailer",
+      "date": "2023-11-29",
+      "approximateDate": true,
+      "duration": 380
+    },
+    {
+      "id": "5VJtedkSBno",
+      "title": "FILM CRUX Megabundle | What's Included?",
+      "date": "2022-11-29",
+      "approximateDate": true,
+      "duration": 71
+    },
+    {
+      "id": "96Cgf8HTAGQ",
+      "title": "How We Made an Epic Fantasy Trailer with Just Stock Footage",
+      "date": "2022-11-29",
+      "approximateDate": true,
+      "duration": 312
+    },
+    {
+      "id": "jM1TFSuOLqU",
+      "title": "9 Mindblowing Tools for Filmmakers",
+      "date": "2022-11-29",
+      "approximateDate": true,
+      "duration": 242
+    },
+    {
+      "id": "Q6dpHA8iGvU",
+      "title": "TERMINUS | Retro Effects Pack",
+      "date": "2022-11-29",
+      "approximateDate": true,
+      "duration": 54
+    },
+    {
+      "id": "skZ_XYLcNnY",
+      "title": "SOL Vol. 3 | Drag-and-Drop Space VFX",
+      "date": "2022-11-29",
+      "approximateDate": true,
+      "duration": 38
+    },
+    {
+      "id": "yg7199urRvQ",
+      "title": "FILM CRUX Megabundle - Persephone",
+      "date": "2022-11-29",
+      "approximateDate": true,
+      "duration": 41
+    },
+    {
+      "id": "YZDT3EFqNcY",
+      "title": "The Old Gods",
+      "date": "2022-11-29",
+      "approximateDate": true,
+      "duration": 53
+    },
+    {
+      "id": "1KqF8bslApI",
+      "title": "Free Transitions Vol. 2 by FILM CRUX",
+      "date": "2021-11-29",
+      "approximateDate": true,
+      "duration": 74
+    },
+    {
+      "id": "2OJRvFT2sAc",
+      "title": "IMMERSION | Foley Sound Effects | Nomad",
+      "date": "2021-11-29",
+      "approximateDate": true,
+      "duration": 155
+    },
+    {
+      "id": "7JKYD1JwD2A",
+      "title": "15 Free Transitions for Adobe Premiere Pro (and How to Use Them)",
+      "date": "2021-11-29",
+      "approximateDate": true,
+      "duration": 320
+    },
+    {
+      "id": "Bcd2Larghs8",
+      "title": "OCTIVE Cinematic Music Library Vol. 3",
+      "date": "2021-11-29",
+      "approximateDate": true,
+      "duration": 91
+    },
+    {
+      "id": "cK7G8_Q0bDM",
+      "title": "OCTIVE Cinematic Music Vol. 1 - Oneironaut",
+      "date": "2021-11-29",
+      "approximateDate": true,
+      "duration": 134
+    },
+    {
+      "id": "DY5LK9mpJ7w",
+      "title": "OCTIVE | Cinematic Music Vol  1",
+      "date": "2021-11-29",
+      "approximateDate": true,
+      "duration": 104
+    },
+    {
+      "id": "HSeSvZnd1Xc",
+      "title": "ENOUGH",
+      "date": "2021-11-29",
+      "approximateDate": true,
+      "duration": 82
+    },
+    {
+      "id": "Iz9xImKVrUo",
+      "title": "OCTIVE Cinematic Music Vol. 2",
+      "date": "2021-11-29",
+      "approximateDate": true,
+      "duration": 87
+    },
+    {
+      "id": "Jxkv61APuxU",
+      "title": "OCTIVE Cinematic Music Vol. 1 - Offworld",
+      "date": "2021-11-29",
+      "approximateDate": true,
+      "duration": 194
+    },
+    {
+      "id": "kNTwq12OY44",
+      "title": "SOL | Space VFX Elements",
+      "date": "2021-11-29",
+      "approximateDate": true,
+      "duration": 41
+    },
+    {
+      "id": "MPL0KEwUg60",
+      "title": "IMMERSION Foley Sound Effects Library",
+      "date": "2021-11-29",
+      "approximateDate": true,
+      "duration": 53
+    },
+    {
+      "id": "pWi8UMpcLtM",
+      "title": "How to do Space VFX Using SOL",
+      "date": "2021-11-29",
+      "approximateDate": true,
+      "duration": 745
+    },
+    {
+      "id": "rRH9XJcy7K0",
+      "title": "SOL Vol. 2 | Space VFX Elements",
+      "date": "2021-11-29",
+      "approximateDate": true,
+      "duration": 50
+    },
+    {
+      "id": "vadtNKG1bGM",
+      "title": "IMMERSION | Nomad (Unrated Version)",
+      "date": "2021-11-29",
+      "approximateDate": true,
+      "duration": 183
+    },
+    {
+      "id": "WQC7fXi9wYM",
+      "title": "OCTIVE Cinematic Music Vol. 1 - Arcadia",
+      "date": "2021-11-29",
+      "approximateDate": true,
+      "duration": 168
+    },
+    {
+      "id": "4gpSsFEl_T0",
+      "title": "13 Sound Design Tips for More Cinematic Films",
+      "date": "2020-11-29",
+      "approximateDate": true,
+      "duration": 269
+    },
+    {
+      "id": "BjD7Za9MHZM",
+      "title": "SINGULARITY | Sound Design for Filmmakers",
+      "date": "2020-11-29",
+      "approximateDate": true,
+      "duration": 30
+    },
+    {
+      "id": "CJGgk_HuBxw",
+      "title": "Sound Design for Filmmakers | SINGULARITY",
+      "date": "2020-11-29",
+      "approximateDate": true,
+      "duration": 53
+    },
+    {
+      "id": "HqzNnBkeEtQ",
+      "title": "VERITE - Official Trailer",
+      "date": "2020-11-29",
+      "approximateDate": true,
+      "duration": 55
+    },
+    {
+      "id": "IREThXOlcVs",
+      "title": "SINGULARITY VFX Breakdown",
+      "date": "2020-11-29",
+      "approximateDate": true,
+      "duration": 80
+    },
+    {
+      "id": "ZWoY-iEwgIU",
+      "title": "Free Braaam Sound Effects",
+      "date": "2020-11-29",
+      "approximateDate": true,
+      "duration": 45
+    },
+    {
+      "id": "bLBP_nuVNf4",
+      "title": "Solving Problems with Pickle Rick",
+      "date": "2019-11-29",
+      "approximateDate": true,
+      "duration": 255
+    },
+    {
+      "id": "dcbc-j8yYX0",
+      "title": "15 Free Glitch Transitions for Adobe Premiere Pro (and How to Use Them)",
+      "date": "2019-11-29",
+      "approximateDate": true,
+      "duration": 299
+    },
+    {
+      "id": "ikEUqhOnqeQ",
+      "title": "SINGULARITY | Cinematic Sound Effects",
+      "date": "2019-11-29",
+      "approximateDate": true,
+      "duration": 55
+    },
+    {
+      "id": "K6BGxikCRT4",
+      "title": "Anime Inspired",
+      "date": "2019-11-29",
+      "approximateDate": true,
+      "duration": 124
+    },
+    {
+      "id": "t2mYNBmbFx4",
+      "title": "SINGULARITY | Cinematic Sound Effects Library",
+      "date": "2019-11-29",
+      "approximateDate": true,
+      "duration": 82
+    },
+    {
+      "id": "UU7W0ZNvWWo",
+      "title": "24 Free Transitions for Adobe Premiere Pro (and How to Use Them)",
+      "date": "2019-11-29",
+      "approximateDate": true,
+      "duration": 319
+    },
+    {
+      "id": "Wcgh1OP5KVw",
+      "title": "Free FILM CRUX Glitch Transitions Vol. 1",
+      "date": "2019-11-29",
+      "approximateDate": true,
+      "duration": 47
+    },
+    {
+      "id": "WFSJok0AceQ",
+      "title": "Inception Film Theory | Mal's Totem",
+      "date": "2019-11-29",
+      "approximateDate": true,
+      "duration": 209
+    },
+    {
+      "id": "ZbBtqBF1XG8",
+      "title": "FILM CRUX Transitions Vol. 1 Trailer",
+      "date": "2019-11-29",
+      "approximateDate": true,
+      "duration": 58
+    },
+    {
+      "id": "aADzGMdsL5w",
+      "title": "Free Letterbox Templates (and How to Use Them)",
+      "date": "2018-11-29",
+      "approximateDate": true,
+      "duration": 135
+    },
+    {
+      "id": "LIlQiIRMKUM",
+      "title": "9 Free LUTs for Adobe Premiere Pro (and How to Use Them)",
+      "date": "2018-11-29",
+      "approximateDate": true,
+      "duration": 123
+    }
+  ]
+}
