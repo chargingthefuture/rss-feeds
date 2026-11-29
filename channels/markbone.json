@@ -1,0 +1,2151 @@
+{
+  "slug": "markbone",
+  "name": "markbone",
+  "channelUrl": "https://www.youtube.com/@markbone",
+  "collectedAt": "2026-11-29",
+  "cutoff": "2024-09-01",
+  "videos": [
+    {
+      "id": "ORHjtQGyaXs",
+      "title": "buried alive on Mt Everest | Erich Roepke",
+      "date": "2026-11-26",
+      "approximateDate": true,
+      "duration": 5383
+    },
+    {
+      "id": "rDJnynzRrX4",
+      "title": "the highest aerial shot ever filmed",
+      "date": "2026-11-25",
+      "approximateDate": true,
+      "duration": 3448
+    },
+    {
+      "id": "EBD-r978MXU",
+      "title": "the art of masking in DaVinci Resolve",
+      "date": "2026-11-17",
+      "approximateDate": true,
+      "duration": 1969
+    },
+    {
+      "id": "sIy_qY7uSAA",
+      "title": "the death of the YouTube filmmaker",
+      "date": "2026-11-02",
+      "approximateDate": true,
+      "duration": 650
+    },
+    {
+      "id": "1sgB91FU5Iw",
+      "title": "THE STANDARD - Chris Bumstead Official Documentary Trailer",
+      "date": "2026-10-30",
+      "approximateDate": true,
+      "duration": 125
+    },
+    {
+      "id": "muETZQwM0QM",
+      "title": "the art of not giving a Rip | Cinematographer David Bolen",
+      "date": "2026-10-30",
+      "approximateDate": true,
+      "duration": 3105
+    },
+    {
+      "id": "ptRgIKqY1Ns",
+      "title": "Breaking Down Every Major Color Grade in Film",
+      "date": "2026-10-30",
+      "approximateDate": true,
+      "duration": 885
+    },
+    {
+      "id": "G8AN19XNPiI",
+      "title": "filmmaking advice that needs to die",
+      "date": "2026-09-30",
+      "approximateDate": true,
+      "duration": 753
+    },
+    {
+      "id": "mzassoGXAPA",
+      "title": "Forget Hollywood. Film Retirement Homes",
+      "date": "2026-09-30",
+      "approximateDate": true,
+      "duration": 673
+    },
+    {
+      "id": "xTR-5KG8cCE",
+      "title": "Everything you need to know about interviews in 8 minutes",
+      "date": "2026-09-30",
+      "approximateDate": true,
+      "duration": 481
+    },
+    {
+      "id": "yrIHN2zoXKg",
+      "title": "Zooms vs Primes: a dumb debate",
+      "date": "2026-09-30",
+      "approximateDate": true,
+      "duration": 776
+    },
+    {
+      "id": "s6K0RQQWFAs",
+      "title": "You Asked Me to Review Your Films…",
+      "date": "2026-08-30",
+      "approximateDate": true,
+      "duration": 1285
+    },
+    {
+      "id": "T9leIKBHxp4",
+      "title": "holy $#!t… it happened",
+      "date": "2026-08-30",
+      "approximateDate": true,
+      "duration": 1148
+    },
+    {
+      "id": "tCU-hOHu0-Q",
+      "title": "our FX5 rig was a bit crazy",
+      "date": "2026-08-30",
+      "approximateDate": true,
+      "duration": 1421
+    },
+    {
+      "id": "2kr6FI8A8mc",
+      "title": "SONY FX5 | Official Behind The Scenes Documentary (Gareth Edwards)",
+      "date": "2026-07-30",
+      "approximateDate": true,
+      "duration": 311
+    },
+    {
+      "id": "CK2j7e87MJA",
+      "title": "SONY FX5 a Filmmaker’s Review",
+      "date": "2026-07-30",
+      "approximateDate": true,
+      "duration": 1190
+    },
+    {
+      "id": "QPVjlY1729c",
+      "title": "full pre production breakdown: SONY FX5 Film | Gareth Edwards",
+      "date": "2026-07-30",
+      "approximateDate": true,
+      "duration": 1147
+    },
+    {
+      "id": "Qrc_etJUreA",
+      "title": "hollywood didn’t see this coming",
+      "date": "2026-07-30",
+      "approximateDate": true,
+      "duration": 729
+    },
+    {
+      "id": "ahDTLrz2LCQ",
+      "title": "How to Shoot a Documentary in One Day (Complete Blueprint)",
+      "date": "2026-06-30",
+      "approximateDate": true,
+      "duration": 1108
+    },
+    {
+      "id": "aqHl-tjUjcE",
+      "title": "perfect skin tones in davinci resolve",
+      "date": "2026-06-30",
+      "approximateDate": true,
+      "duration": 2074
+    },
+    {
+      "id": "V6dCfknHTm8",
+      "title": "simple tricks to hiding lights in a scene",
+      "date": "2026-06-30",
+      "approximateDate": true,
+      "duration": 931
+    },
+    {
+      "id": "mQs-VyjewMI",
+      "title": "Canon R6 V, enough to make us switch from the Fx3?",
+      "date": "2026-05-30",
+      "approximateDate": true,
+      "duration": 802
+    },
+    {
+      "id": "8-VeHecv6hs",
+      "title": "The Story System for great films",
+      "date": "2026-04-30",
+      "approximateDate": true,
+      "duration": 1946
+    },
+    {
+      "id": "8YelA0jwxc4",
+      "title": "simply the best opening to a film",
+      "date": "2026-04-30",
+      "approximateDate": true,
+      "duration": 515
+    },
+    {
+      "id": "dLP1DJOEnCw",
+      "title": "documentary pre-production made simple",
+      "date": "2026-04-30",
+      "approximateDate": true,
+      "duration": 1041
+    },
+    {
+      "id": "dyNUrnVf5SU",
+      "title": "everyone mounts their monitor wrong (here’s why)",
+      "date": "2026-04-30",
+      "approximateDate": true,
+      "duration": 1016
+    },
+    {
+      "id": "l8vFfUySCf4",
+      "title": "these lenses are suspiciously cheap",
+      "date": "2026-04-30",
+      "approximateDate": true,
+      "duration": 549
+    },
+    {
+      "id": "ONMCHe5cLd0",
+      "title": "AI has and will fail us",
+      "date": "2026-04-30",
+      "approximateDate": true,
+      "duration": 592
+    },
+    {
+      "id": "1dnPHNoFNbQ",
+      "title": "How to master documentary storytelling",
+      "date": "2026-03-30",
+      "approximateDate": true,
+      "duration": 694
+    },
+    {
+      "id": "tAGa4hA6tTI",
+      "title": "Oscar Winner: The Singers - where cinema is headed",
+      "date": "2026-03-30",
+      "approximateDate": true,
+      "duration": 1672
+    },
+    {
+      "id": "eSzr_-MSia8",
+      "title": "I ignored this part of lighting for years",
+      "date": "2025-12-30",
+      "approximateDate": true,
+      "duration": 756
+    },
+    {
+      "id": "uHSgUrHyTPM",
+      "title": "DaVinci Resolve PowerGrade",
+      "date": "2025-12-30",
+      "approximateDate": true,
+      "duration": 89
+    },
+    {
+      "id": "-xaqkcgtEDM",
+      "title": "the strangest piece of lighting gear (that works)",
+      "date": "2025-11-30",
+      "approximateDate": true,
+      "duration": 520
+    },
+    {
+      "id": "1sZ3dqe3TMM",
+      "title": "Hollywood is dying. Documentary is thriving.",
+      "date": "2025-11-30",
+      "approximateDate": true,
+      "duration": 636
+    },
+    {
+      "id": "2fAIsIDVLgY",
+      "title": "the lens that changed cinema forever",
+      "date": "2025-11-30",
+      "approximateDate": true,
+      "duration": 1020
+    },
+    {
+      "id": "4ikhg-fOfUg",
+      "title": "DaVinci Resolve cinematic mini masterclass",
+      "date": "2025-11-30",
+      "approximateDate": true,
+      "duration": 1007
+    },
+    {
+      "id": "6ZUesC0DTuM",
+      "title": "the most cinematic documentary ever made?",
+      "date": "2025-11-30",
+      "approximateDate": true,
+      "duration": 1509
+    },
+    {
+      "id": "aWSGXrirtNs",
+      "title": "Labor & Love (Nikon ZR)",
+      "date": "2025-11-30",
+      "approximateDate": true,
+      "duration": 198
+    },
+    {
+      "id": "bNZPg7IUGac",
+      "title": "why Adolescence was shot on this one lens",
+      "date": "2025-11-30",
+      "approximateDate": true,
+      "duration": 589
+    },
+    {
+      "id": "cAYorpu4iHc",
+      "title": "This documentary took 5 years. What we learned",
+      "date": "2025-11-30",
+      "approximateDate": true,
+      "duration": 797
+    },
+    {
+      "id": "CCnGHFxK_dk",
+      "title": "why Shōgun feels so cinematic",
+      "date": "2025-11-30",
+      "approximateDate": true,
+      "duration": 1257
+    },
+    {
+      "id": "dVYcFI2fM4c",
+      "title": "SONY FX2. Did we need this camera?",
+      "date": "2025-11-30",
+      "approximateDate": true,
+      "duration": 564
+    },
+    {
+      "id": "F7uqrzjuPzE",
+      "title": "what I wish someone told me when I started filmmaking",
+      "date": "2025-11-30",
+      "approximateDate": true,
+      "duration": 566
+    },
+    {
+      "id": "gu0_2GCFR3A",
+      "title": "how the biggest interview of my life shifted my cinematography forever",
+      "date": "2025-11-30",
+      "approximateDate": true,
+      "duration": 854
+    },
+    {
+      "id": "HeKT2AvSvhQ",
+      "title": "I shot a whole film on the Nikon ZR —here’s what I learned",
+      "date": "2025-11-30",
+      "approximateDate": true,
+      "duration": 1071
+    },
+    {
+      "id": "hMa9Aa05nic",
+      "title": "one commercial launched her career",
+      "date": "2025-11-30",
+      "approximateDate": true,
+      "duration": 763
+    },
+    {
+      "id": "HMabsmMsNxY",
+      "title": "this screwed up Hollywood & storytelling forever",
+      "date": "2025-11-30",
+      "approximateDate": true,
+      "duration": 840
+    },
+    {
+      "id": "IBaj67YL6iY",
+      "title": "Nikon ZR Review | Incredible Image but Some Frustrations",
+      "date": "2025-11-30",
+      "approximateDate": true,
+      "duration": 936
+    },
+    {
+      "id": "jgaJzJH0vB4",
+      "title": "editing made fast",
+      "date": "2025-11-30",
+      "approximateDate": true,
+      "duration": 702
+    },
+    {
+      "id": "JKpGpQnan8g",
+      "title": "the lightest 'cine' lenses in the world",
+      "date": "2025-11-30",
+      "approximateDate": true,
+      "duration": 858
+    },
+    {
+      "id": "L5KmQlFA8m8",
+      "title": "One Room, Three Looks. Quick Interview Lighting Guide",
+      "date": "2025-11-30",
+      "approximateDate": true,
+      "duration": 605
+    },
+    {
+      "id": "l9F5GaFwhL4",
+      "title": "why you're not getting hired",
+      "date": "2025-11-30",
+      "approximateDate": true,
+      "duration": 693
+    },
+    {
+      "id": "lVoOri8Ac6M",
+      "title": "the bizarre cinematography of White Lotus",
+      "date": "2025-11-30",
+      "approximateDate": true,
+      "duration": 707
+    },
+    {
+      "id": "lXhpsqHN-QU",
+      "title": "how cinematographers shot list",
+      "date": "2025-11-30",
+      "approximateDate": true,
+      "duration": 749
+    },
+    {
+      "id": "NOrTSb-kZC4",
+      "title": "How I Light Every Interview (my 10-step system)",
+      "date": "2025-11-30",
+      "approximateDate": true,
+      "duration": 977
+    },
+    {
+      "id": "p5sF94oIXuc",
+      "title": "Your footage, critiqued by a Pro DP",
+      "date": "2025-11-30",
+      "approximateDate": true,
+      "duration": 1621
+    },
+    {
+      "id": "RheGc3Cpvuw",
+      "title": "Where great documentary ideas come from",
+      "date": "2025-11-30",
+      "approximateDate": true,
+      "duration": 1417
+    },
+    {
+      "id": "S6CeaAM76w4",
+      "title": "cinematic interviews, made simple",
+      "date": "2025-11-30",
+      "approximateDate": true,
+      "duration": 736
+    },
+    {
+      "id": "TiW5zMTEU5M",
+      "title": "CBUM: How we filmed this documentary",
+      "date": "2025-11-30",
+      "approximateDate": true,
+      "duration": 1605
+    },
+    {
+      "id": "tXwDevQCQmk",
+      "title": "the blueprint for great documentaries",
+      "date": "2025-11-30",
+      "approximateDate": true,
+      "duration": 832
+    },
+    {
+      "id": "tzELWHmc2Zs",
+      "title": "Light with intention",
+      "date": "2025-11-30",
+      "approximateDate": true,
+      "duration": 1053
+    },
+    {
+      "id": "v-L4_AUNGAk",
+      "title": "every great film must have this",
+      "date": "2025-11-30",
+      "approximateDate": true,
+      "duration": 686
+    },
+    {
+      "id": "z22oyMD0Jyk",
+      "title": "how to unlock bigger client budgets",
+      "date": "2025-11-30",
+      "approximateDate": true,
+      "duration": 900
+    },
+    {
+      "id": "_6Ps1iMIm6o",
+      "title": "Ultimate Filmmaking Career Guide: step by step",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 553
+    },
+    {
+      "id": "0e2Gve7b4Yw",
+      "title": "The Standard | Chris Bumstead Documentary - Teaser",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 93
+    },
+    {
+      "id": "24bZVz535_g",
+      "title": "How A24 is Taking Over Hollywood",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 716
+    },
+    {
+      "id": "4h0tTeQf2yc",
+      "title": "Reviewing your cinematography",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 1036
+    },
+    {
+      "id": "4Ymr6hMSgOA",
+      "title": "Editing Music: what you’re getting wrong",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 1603
+    },
+    {
+      "id": "5o9XhNC4-3s",
+      "title": "Camera Comparisons: the 2024 battle is HEATING up",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 934
+    },
+    {
+      "id": "9Y4mSNQrM4w",
+      "title": "Cinematic tips: a whole year of documentary filming in 8min",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 560
+    },
+    {
+      "id": "BfMogaforDg",
+      "title": "Ranked: top 100 documentaries of all time",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 602
+    },
+    {
+      "id": "Cb4OcxUkIRE",
+      "title": "Two Key Questions to ask all clients",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 616
+    },
+    {
+      "id": "F3vga7x_6N0",
+      "title": "The 25 Best Films of 2023",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 956
+    },
+    {
+      "id": "fz1myaQZRpk",
+      "title": "Breakdown: High End Netflix Style Interviews",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 747
+    },
+    {
+      "id": "Gfnf8OOGS-c",
+      "title": "Our Creative Process: Documentary BTS",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 737
+    },
+    {
+      "id": "HtTXarktfxQ",
+      "title": "How Cinéma Vérité Changed Hollywood Forever",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 718
+    },
+    {
+      "id": "i5PYwRMt_S4",
+      "title": "why this one shot changed my cinematography forever",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 612
+    },
+    {
+      "id": "KBPoy8FKHK0",
+      "title": "I just gave away $10K in Camera Gear & you could be next!",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 734
+    },
+    {
+      "id": "l11BK9mfd70",
+      "title": "Never Skip These Steps Before Shooting (+HUGE Fx6 Giveaway)",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 687
+    },
+    {
+      "id": "MCocVj-ySe0",
+      "title": "Get High End Cinematography for No Budget",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 972
+    },
+    {
+      "id": "MO2MefHBWoo",
+      "title": "Hollywood is in a Crisis",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 617
+    },
+    {
+      "id": "njq95IvH_vI",
+      "title": "Tearing apart your “cinematic” interviews",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 956
+    },
+    {
+      "id": "nrf2xJ1cmKE",
+      "title": "my (tiny but powerful) interview lighting kit",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 504
+    },
+    {
+      "id": "oWKXu5yppc0",
+      "title": "Master the Art of Interviewing: step-by-step",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 591
+    },
+    {
+      "id": "OZmxsoXAtEs",
+      "title": "Finding Your Path: Podcast with Filmmaker Michael Del Monte",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 5570
+    },
+    {
+      "id": "PDz5quqeJsc",
+      "title": "Trails of Dust (Short Documentary)",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 364
+    },
+    {
+      "id": "PI6YaHZopmw",
+      "title": "Swapping Out Your Music. I re-edit your films",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 842
+    },
+    {
+      "id": "pxqdbKgCwBw",
+      "title": "how to create natural ‘cinematic’ lighting",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 755
+    },
+    {
+      "id": "pzktIyA9osY",
+      "title": "Updated gear setup [solo crew doc filmmaking]",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 1042
+    },
+    {
+      "id": "r10zcGbjn14",
+      "title": "this one piece of gear changed the way I shoot forever",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 438
+    },
+    {
+      "id": "rMPJQAAojEI",
+      "title": "How Filmmaking Has Changed in 2024",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 631
+    },
+    {
+      "id": "SlLbkeNH9to",
+      "title": "Overrated: Camera features that don't matter [ft Gerald Undone]",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 1243
+    },
+    {
+      "id": "sq_fvpI9YM0",
+      "title": "Will AI and Sora kill filmmaking?",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 759
+    },
+    {
+      "id": "Uab0wR9zNPA",
+      "title": "ASD BAND: THE MOVIE | NEW Official Trailer",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 120
+    },
+    {
+      "id": "uvDG6puNdJI",
+      "title": "ugly locations | beautiful lighting",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 1156
+    },
+    {
+      "id": "VpIZ8ue1YHU",
+      "title": "The Unexpected Lessons of 2023",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 650
+    },
+    {
+      "id": "wdjkgRq3jqY",
+      "title": "how to mic someone like a pro",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 407
+    },
+    {
+      "id": "WGE2zxDZc1Q",
+      "title": "it's time",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 995
+    },
+    {
+      "id": "WHrrKgeL_Gw",
+      "title": "A Pro Editor’s top five tips for any edit",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 509
+    },
+    {
+      "id": "Yg315JiuYQI",
+      "title": "AI, CBUM, The Future of Netflix, and Filming in The Fentanyl Crisis: Podcast",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 6022
+    },
+    {
+      "id": "YKkxNPzkutQ",
+      "title": "Win Your Pitch: Treatments & Pitch Decks",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 229
+    },
+    {
+      "id": "Z_x1KOO6ANk",
+      "title": "shoot it better",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 643
+    },
+    {
+      "id": "zvQCPeHY-OA",
+      "title": "making the best documentaries overseas: top tips",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 555
+    },
+    {
+      "id": "_g4hRbk8Ypc",
+      "title": "A Directors Guide to Commercial & Documentary Filmmaking",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 944
+    },
+    {
+      "id": "_MbHN-9d30Y",
+      "title": "Foundations of Documentary Editing - How to Edit Scenes Like A Pro",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 1209
+    },
+    {
+      "id": "_SiqKfm-8kA",
+      "title": "iPhone 15 LOG: A Pro Colorist’s Reaction",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 693
+    },
+    {
+      "id": "-4lB6-Y_wcI",
+      "title": "Find Your Next Documentary Film with these tips (+ Sony FX3 Giveaway)",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 681
+    },
+    {
+      "id": "2i2fSHHrJZ8",
+      "title": "My Career Would Have Sucked Without This Advice",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 317
+    },
+    {
+      "id": "3-mxoxn_8qo",
+      "title": "Crush Any Video in 3 Hours",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 616
+    },
+    {
+      "id": "8OlmCEAcA4I",
+      "title": "Why Oppenheimer will ‘save’ Hollywood",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 838
+    },
+    {
+      "id": "8TzNTA4DFBM",
+      "title": "what separates Hollywood DPs from you",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 700
+    },
+    {
+      "id": "8uc3h2Py3Ao",
+      "title": "Best Collaborations of All Time - Director & DP",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 814
+    },
+    {
+      "id": "BH646X1Bh4A",
+      "title": "Trying to break the DJI Ronin 4D - Documentary Shoot",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 782
+    },
+    {
+      "id": "ebnPKGuL3GY",
+      "title": "Documentary 101: Make BETTER films",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 591
+    },
+    {
+      "id": "eCTVGVbSSmY",
+      "title": "Reviewing Your Demo Reels",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 774
+    },
+    {
+      "id": "eFK7DAiyF-E",
+      "title": "Why Killers of the Flower Moon matters | Dir. Martin Scorsese",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 527
+    },
+    {
+      "id": "eigcUI2rpY8",
+      "title": "PRODIGY - Short Branded Documentary (Sony FX3)",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 256
+    },
+    {
+      "id": "FvozfEQ5UeY",
+      "title": "How To Shoot A Documentary in One Day - Full Guide",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 661
+    },
+    {
+      "id": "G3WM8fhSMBA",
+      "title": "120fps is USELESS. How to mix MULTIPLE frame rates, which one is best?",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 649
+    },
+    {
+      "id": "GKBJqVhrlKk",
+      "title": "Advanced Documentary Interview Lighting - Step by Step",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 1470
+    },
+    {
+      "id": "iJj7mnmxfZM",
+      "title": "How to Get Into Film Festivals (Why They’re Still Important)",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 526
+    },
+    {
+      "id": "J58XIwntlpY",
+      "title": "FX6 GIVEAWAY - Your Pro Documentary Kit",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 504
+    },
+    {
+      "id": "JosQRCFDlTY",
+      "title": "World's Smallest & 'Brightest' 200 Watt Light?!",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 531
+    },
+    {
+      "id": "lgxLKPzOLaE",
+      "title": "Mic like a PRO in the Wind: Tutorial",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 903
+    },
+    {
+      "id": "MBRMjoXntTQ",
+      "title": "Your phone is not your friend",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 606
+    },
+    {
+      "id": "MjszijVOeuI",
+      "title": "Complete Run & Gun Cinematography Breakdown",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 826
+    },
+    {
+      "id": "mx3NRL2xbxA",
+      "title": "Best Mirrorless Camera Setup",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 842
+    },
+    {
+      "id": "NTSCXn7gKc0",
+      "title": "TORNADO CHASING (TRAILER): Chase it From the South",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 81
+    },
+    {
+      "id": "ntYTdWDoJ1I",
+      "title": "Rules For Making Your Best Film (That Aren’t Camera Specs)",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 777
+    },
+    {
+      "id": "OmFOj6rGEss",
+      "title": "Directing 101: Tips No One Tells You",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 464
+    },
+    {
+      "id": "PYHNOV3z8uE",
+      "title": "Get Your Work Noticed - FX3 SHORT FILM",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 571
+    },
+    {
+      "id": "QCu6GiEWMvY",
+      "title": "Why Life Looks Better in Movies - Hollywood Lighting Breakdown",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 604
+    },
+    {
+      "id": "S_sZWtaegx0",
+      "title": "Beyond the Basics: Advanced Lighting & Cinematography",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 798
+    },
+    {
+      "id": "sHCP6_38BII",
+      "title": "Best Lighting: Small Room, Minimal Gear for Interviews & Zoom Calls",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 476
+    },
+    {
+      "id": "uAIBEdPRQDY",
+      "title": "The Perfect Documentary Setup (GIVEAWAY)",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 519
+    },
+    {
+      "id": "V0SuPglv7s0",
+      "title": "Tornado Hunting: Chase It From The South",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 1482
+    },
+    {
+      "id": "XNaB3dKjCVQ",
+      "title": "Smooth Amazing Handheld - No Gimbals",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 574
+    },
+    {
+      "id": "xYInCw-ESus",
+      "title": "How AI Has Changed Editing Forever:  Resolve VS Premiere & More",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 582
+    },
+    {
+      "id": "YCHVC9SSU_M",
+      "title": "The Art of the Interview: Get Better Sound Bites",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 602
+    },
+    {
+      "id": "_V5KEV9HbmM",
+      "title": "Quick Indoor Cinematography Tips | Sony Fx30",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 536
+    },
+    {
+      "id": "0zeUvJzjPTI",
+      "title": "Cinematic Low Budget Commercials - MasterClass",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 819
+    },
+    {
+      "id": "4E5DkR87SwI",
+      "title": "Every Interview Style Explained (A documentary masterclass)",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 596
+    },
+    {
+      "id": "4mn_fnPYVJU",
+      "title": "Passive Income: How to Make An Actual Living Off Youtube",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 693
+    },
+    {
+      "id": "7D3DqvFn-Yc",
+      "title": "Go from Videographer to Filmmaker: One Tip",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 584
+    },
+    {
+      "id": "84Dpt-NJO2A",
+      "title": "Simple Tips, Making a Feature Film: Q&A Answering Your Questions",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 549
+    },
+    {
+      "id": "8GEclgkmenM",
+      "title": "iPhone 14 Pro Max - A Filmmakers Perspective After 1 Month",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 646
+    },
+    {
+      "id": "9Q6qi3DF3Lw",
+      "title": "Nail Your Exposure Every Time",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 555
+    },
+    {
+      "id": "AFDiKkU_ZaQ",
+      "title": "SMARTER & FASTER: 5 Editing Tips in 5 Min",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 359
+    },
+    {
+      "id": "BW2QeBsO6lM",
+      "title": "Top Editing Mistakes - Beginners Guide to Professional Editing",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 592
+    },
+    {
+      "id": "BzCMTzByE08",
+      "title": "CRUSH Any Live/Multicam Shoot: A Masterclass",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 631
+    },
+    {
+      "id": "C_EoouRA1hg",
+      "title": "Cinematographers Bible - 6 Rules Every DP Should Know",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 501
+    },
+    {
+      "id": "cuGLu6Unpbg",
+      "title": "It Took 12 Years to Accomplish This",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 689
+    },
+    {
+      "id": "DlbxWIQpng4",
+      "title": "What's ACTUALLY in my Bag? 2022",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 578
+    },
+    {
+      "id": "dQsPuG9rH9c",
+      "title": "Ronin 4D; Is It Worth $12,000!? (We tested it on a real documentary)",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 666
+    },
+    {
+      "id": "EaQLfFn_LmA",
+      "title": "We All Get Stuck (w/ Pete McKinnon)",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 617
+    },
+    {
+      "id": "FHQsoKSCX2Y",
+      "title": "EDIT FASTER: How to Edit a TON of Footage Fast",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 390
+    },
+    {
+      "id": "fkzKQ9Mrlhs",
+      "title": "How I Shot this Motorcycle Documentary Q&A",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 911
+    },
+    {
+      "id": "gH762FcnQog",
+      "title": "Improve Any Film With This One Tip",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 456
+    },
+    {
+      "id": "I7y9JHo_Ed4",
+      "title": "Better Your Storytelling - 5 Quick Tips",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 435
+    },
+    {
+      "id": "ickJ5PLaqZU",
+      "title": "Fx3 GIVEAWAY plus NEW Firmware 2.00",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 902
+    },
+    {
+      "id": "IuqE0NeU05M",
+      "title": "OKAY! The Autism Spectrum Band Film (OFFICIAL TRAILER)",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 171
+    },
+    {
+      "id": "Iwr9SGo1qsU",
+      "title": "How to Make People Comfortable on Camera for Interviews + B-Roll",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 423
+    },
+    {
+      "id": "J6P8bWrjeIg",
+      "title": "Intro to Better Storytelling (4 steps in 5min)",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 395
+    },
+    {
+      "id": "JLqMMyvJP9s",
+      "title": "Good Story Telling: A Simple Breakdown",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 536
+    },
+    {
+      "id": "JR70nfDZehM",
+      "title": "The TRUTH About Passive Income",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 631
+    },
+    {
+      "id": "JWJV_OoiJaw",
+      "title": "How To Make a Documentary About Yourself, Family or Friends",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 549
+    },
+    {
+      "id": "mAPvoSBmGws",
+      "title": "5 Minutes. 5 Tips. LIGHTING Essentials",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 403
+    },
+    {
+      "id": "mB_weHQSfbE",
+      "title": "Make Your Audio & Voice Better in 3min",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 460
+    },
+    {
+      "id": "MkWIVP7ir4w",
+      "title": "This Could Be Your Moment",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 401
+    },
+    {
+      "id": "mYDx0ZIp8OU",
+      "title": "How to Find Your Next Film",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 522
+    },
+    {
+      "id": "nAgXR-Z9vFM",
+      "title": "MILE BY MILE (Dakar - Short Documentary)",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 590
+    },
+    {
+      "id": "nDpn7KRCeYk",
+      "title": "How to unlock YOUR next CREATIVE IDEA",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 535
+    },
+    {
+      "id": "oIw57sdgzl8",
+      "title": "Ultimate Documentary Setup: Full  Breakdown",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 445
+    },
+    {
+      "id": "os4imxXvFX0",
+      "title": "TOP 3 FILM EDITING TIPS (Promise this not about cool 'transitions') - Shot on Fx30",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 626
+    },
+    {
+      "id": "OWnuEAlZHjI",
+      "title": "Film Directors Handbook: 5 Rules You Should Know",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 480
+    },
+    {
+      "id": "qf0iq9Z9itw",
+      "title": "We Caught a Tornado",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 744
+    },
+    {
+      "id": "qQwe8KKM9E4",
+      "title": "5 Minutes. 5 Tips. Growing Your Channel/Brand",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 330
+    },
+    {
+      "id": "reKYGV7WEb0",
+      "title": "One Lost Many Found - Short documentary about losing a parent",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 1119
+    },
+    {
+      "id": "RO0YUu3xq1Y",
+      "title": "My 5 BEST TIPS for Filming By Yourself",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 431
+    },
+    {
+      "id": "sjHeVCIsf7g",
+      "title": "FX30: Sony's Newest Most Affordable Cine Camera",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 548
+    },
+    {
+      "id": "sqfFKYvwFKc",
+      "title": "How to Communicate Your Ideas: Guide to PITCH DECKS",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 425
+    },
+    {
+      "id": "T-qeRv8eyy8",
+      "title": "5 MINUTES - 5 TIPS. Cinematic Foundations.",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 317
+    },
+    {
+      "id": "UhPnr3btq6U",
+      "title": "You Only Have 48HRS",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 91
+    },
+    {
+      "id": "ZsT2Akk7Vg4",
+      "title": "Fx3 Contest Winner ANNOUNCED",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 637
+    },
+    {
+      "id": "_RPiG5wVszY",
+      "title": "KILL OR BE KILLED - Short Documentary",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 447
+    },
+    {
+      "id": "0a-NVCuEWbo",
+      "title": "How To Enjoy Your Career Journey",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 511
+    },
+    {
+      "id": "1hCLTe_XrLM",
+      "title": "Music for Film: The Mistakes You're Making, 3 Tips.",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 592
+    },
+    {
+      "id": "1KF8Bl27EnI",
+      "title": "How To Interview BETTER: Documentary, Podcast, & Corporate",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 498
+    },
+    {
+      "id": "2JNCxpkaC4M",
+      "title": "A Simple Task That Changed My Life",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 395
+    },
+    {
+      "id": "2VGTlK9APIQ",
+      "title": "All GREAT Creators Have This One Thing",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 369
+    },
+    {
+      "id": "3KV2MPSrlEs",
+      "title": "EVERY STEP of Commercial FILMMAKING Explained: in 10min",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 632
+    },
+    {
+      "id": "3MiEtdTOUgA",
+      "title": "Meet the top documentary filmmakers in the world",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 136
+    },
+    {
+      "id": "5QeX4xkKyPQ",
+      "title": "I want to quit.",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 472
+    },
+    {
+      "id": "6Zn2HvmMmGE",
+      "title": "SONY FX3: MIRRORLESS FOR FILMMAKERS",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 738
+    },
+    {
+      "id": "7S6dcX1eIsU",
+      "title": "I SCREWED UP. You deserve better.",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 628
+    },
+    {
+      "id": "9DBn_9b5zYE",
+      "title": "NO COUNTRY IS AN ISLAND -The Easter Bombing Attacks in Sri Lanka",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 1418
+    },
+    {
+      "id": "ajVKnRibAlU",
+      "title": "FX3 vs FX6 vs FX9 Comparison. Who Reigns Supreme?",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 849
+    },
+    {
+      "id": "anEPXln4Fhg",
+      "title": "The Best Thing to Happen to iPhone... no one is talking about it?!",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 486
+    },
+    {
+      "id": "bsHsLuovMM0",
+      "title": "WHY YOU AREN’T GETTING MORE WORK",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 439
+    },
+    {
+      "id": "esTpsPBSSkM",
+      "title": "WHY 120FPS WON'T LAST. FRAME RATE COMPARISON. What should you shoot with?",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 598
+    },
+    {
+      "id": "fN1ibgbMFug",
+      "title": "Make A Film SOLO: 1 Crew Filming",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 656
+    },
+    {
+      "id": "FOPvzMTzAiQ",
+      "title": "Doc Filmmaking Tips: How We Got Our Film On TV",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 488
+    },
+    {
+      "id": "FwqeVdBxVF4",
+      "title": "Making Editing WAY Easier: Pre Production",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 848
+    },
+    {
+      "id": "gmpCVKxaTeM",
+      "title": "How To Make A FILM for ZERO DOLLARS $0",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 738
+    },
+    {
+      "id": "gz32rH_3vBI",
+      "title": "Getting Cinematic Footage: Any Location, Every Time.",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 477
+    },
+    {
+      "id": "itbW1eNruuI",
+      "title": "PRE PRODUCTION: 3 Simple Steps You Should Always Take Before Filming",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 1049
+    },
+    {
+      "id": "jBd8_kPr8Ew",
+      "title": "I Turned Down TRANSFORMERS to Shoot This?",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 748
+    },
+    {
+      "id": "jndrIcvOAr8",
+      "title": "ONE MAN TEAM: 4 Tips for Filming By Yourself",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 711
+    },
+    {
+      "id": "JSATiuHZ9ic",
+      "title": "I Got Demonetized",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 304
+    },
+    {
+      "id": "KSDzFszS1l4",
+      "title": "Our Documentary is Now Live! Your Views Will Change Lives!",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 333
+    },
+    {
+      "id": "ld0_uwn-Z9s",
+      "title": "Why Your Films Might Be BORING...",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 483
+    },
+    {
+      "id": "Mv2EDDw-Z1Y",
+      "title": "HOW TO BE A BETTER FILMMAKER",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 656
+    },
+    {
+      "id": "n1teToxmftA",
+      "title": "Career Advice I Wish I Knew 10 Years Ago",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 683
+    },
+    {
+      "id": "o0OV4cJ0xtw",
+      "title": "Saving My Career With This One Tip",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 521
+    },
+    {
+      "id": "oGKQQDpKgew",
+      "title": "My Biggest Mistake as a Filmmaker",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 407
+    },
+    {
+      "id": "OXpxRCTcQ1U",
+      "title": "Mark Bone Live Q&A with Michael Del Monte",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 2425
+    },
+    {
+      "id": "Pcc63Wo529g",
+      "title": "Make Your FIRST FILM",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 218
+    },
+    {
+      "id": "rBYinuBkcAY",
+      "title": "Mind Blowing Visuals: $2K CONTEST WINNER ANNOUNCED",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 487
+    },
+    {
+      "id": "rKlVTZIgLdo",
+      "title": "FILTERS: WHY AREN'T YOU USING THEM?! What Every Creator Needs in Their KIT",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 821
+    },
+    {
+      "id": "rTW0394AbCw",
+      "title": "BEHIND THE SCENES: Make Your First DOCUMENTARY",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 486
+    },
+    {
+      "id": "SoKB59hCTX4",
+      "title": "$2000 GIVEAWAY! EPIC TRAILER COMPETITION.",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 586
+    },
+    {
+      "id": "tYLAgdN_K6E",
+      "title": "The MOST Important Filmmaking Tip.",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 357
+    },
+    {
+      "id": "uxPzjB9UTF4",
+      "title": "Stop Making BORING Films. 3 Quick Tips",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 479
+    },
+    {
+      "id": "V9DYqLo6c38",
+      "title": "PRO AUDIO & LAV TIPS: The Ones You Probably Didn't Know",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 850
+    },
+    {
+      "id": "WEKzozhT7wg",
+      "title": "Deciding What To Pursue In YOUR Life",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 570
+    },
+    {
+      "id": "whjWckJ944o",
+      "title": "How To Start A YouTube Channel: Tips To Get 100K+ Subs (REAL ADVICE not just gear tips!)",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 519
+    },
+    {
+      "id": "wUT7aRHg0pE",
+      "title": "TIPS For Making Money With YOUR Filmmaking.",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 489
+    },
+    {
+      "id": "Y0G31dDYmOA",
+      "title": "WHY YOUR CAMERA MIGHT SUCK: Guide to the Right Camera",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 693
+    },
+    {
+      "id": "Y68PIEIpKmo",
+      "title": "TAKE BETTER PHOTOS (5 Tips Every Photographer Should Know)",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 692
+    },
+    {
+      "id": "zb_teT5Kafc",
+      "title": "Your Most Important Filmmaking Tip",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 507
+    },
+    {
+      "id": "ZbiprURYJcM",
+      "title": "BATTLEGROUND (Short Documentary)",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 1095
+    },
+    {
+      "id": "-RHGGVMkNwc",
+      "title": "WHY 120fps IS OVERUSED. FRAME RATE GUIDE: 60/120/180fps",
+      "date": "2020-11-30",
+      "approximateDate": true,
+      "duration": 623
+    },
+    {
+      "id": "0K0jhKXMsbw",
+      "title": "BEHIND THE SCENES of Documentary Filmmaking. ON SET.",
+      "date": "2020-11-30",
+      "approximateDate": true,
+      "duration": 612
+    },
+    {
+      "id": "1N-Yf2p5C9U",
+      "title": "DOCUMENTARY FILMMAKING: Interview Styles and Fundamentals",
+      "date": "2020-11-30",
+      "approximateDate": true,
+      "duration": 701
+    },
+    {
+      "id": "2LxdP9MEO7E",
+      "title": "ZOOM VS PRIME? Quick Guide On Choosing The Right Lens (tutorial begins at 3:12)",
+      "date": "2020-11-30",
+      "approximateDate": true,
+      "duration": 856
+    },
+    {
+      "id": "2tgxFivPx4U",
+      "title": "QUICK HANDHELD CAMERA TIPS and A Musicbed Contest! #HOMEHANDHELDMB #MUSICBED",
+      "date": "2020-11-30",
+      "approximateDate": true,
+      "duration": 396
+    },
+    {
+      "id": "38UlGdgCF_4",
+      "title": "FILMING FAKE CAR SCENES, CAMERA TRICKS LIKE HOLLYWOOD (Poor Man's Process)",
+      "date": "2020-11-30",
+      "approximateDate": true,
+      "duration": 952
+    },
+    {
+      "id": "3pGu42-h3wc",
+      "title": "My Top 10  Cinematic Tips",
+      "date": "2020-11-30",
+      "approximateDate": true,
+      "duration": 341
+    },
+    {
+      "id": "3PV3kNVdAns",
+      "title": "CINEMATIC SHOOTERS GUIDE: POST COLOR CORRECTION (With My New Favourite Tool: Loupedeck CT)",
+      "date": "2020-11-30",
+      "approximateDate": true,
+      "duration": 859
+    },
+    {
+      "id": "4DxvmrRC44U",
+      "title": "Good vs Great. My Biggest Mistake As A Filmmaker",
+      "date": "2020-11-30",
+      "approximateDate": true,
+      "duration": 399
+    },
+    {
+      "id": "5ckVD7KeSdg",
+      "title": "MOST OVERLOOKED TIP as a Filmmaker: Every Great Director Follows This",
+      "date": "2020-11-30",
+      "approximateDate": true,
+      "duration": 539
+    },
+    {
+      "id": "5vo-cLvpKr4",
+      "title": "Making Documentaries: TWO FILMS, ONE DAY! Behind the Scenes",
+      "date": "2020-11-30",
+      "approximateDate": true,
+      "duration": 909
+    },
+    {
+      "id": "8VY2Gx-4PBY",
+      "title": "TOP 5 GEAR YOU NEED: Most Important Camera Gear to Invest In",
+      "date": "2020-11-30",
+      "approximateDate": true,
+      "duration": 526
+    },
+    {
+      "id": "9kcVO_EELhY",
+      "title": "BEST HANDHELD SHOTS - Contest Winners Announced! #homehandheldmb",
+      "date": "2020-11-30",
+      "approximateDate": true,
+      "duration": 830
+    },
+    {
+      "id": "9tacNTkG0sw",
+      "title": "CAMERA SHUTTER: Should You Only Use 1/50 for Video?",
+      "date": "2020-11-30",
+      "approximateDate": true,
+      "duration": 645
+    },
+    {
+      "id": "crwNsT4xGy4",
+      "title": "What MAC Should Filmmakers Buy?",
+      "date": "2020-11-30",
+      "approximateDate": true,
+      "duration": 705
+    },
+    {
+      "id": "CzIJd7QncN0",
+      "title": "I GOT COVID. Here's How I Still Directed a Film from Home",
+      "date": "2020-11-30",
+      "approximateDate": true,
+      "duration": 461
+    },
+    {
+      "id": "DfCH1eX25e8",
+      "title": "FX9: WHY IT'S THE MOST VERSATILE CINEMA CAMERA EVER",
+      "date": "2020-11-30",
+      "approximateDate": true,
+      "duration": 610
+    },
+    {
+      "id": "eITYkg2qam4",
+      "title": "SONY Stabilization Software Will BLOW YOUR MIND",
+      "date": "2020-11-30",
+      "approximateDate": true,
+      "duration": 575
+    },
+    {
+      "id": "eKmsnOFsGQY",
+      "title": "CINEMATIC SHOOTERS GUIDE: Part 1 (Cinematic Shooting Tips & Monitors)",
+      "date": "2020-11-30",
+      "approximateDate": true,
+      "duration": 812
+    },
+    {
+      "id": "G2kjz2w3DgA",
+      "title": "The BEST DOCUMENTARIES OF ALL TIME 🎥🎬 - Our favourite/top 10",
+      "date": "2020-11-30",
+      "approximateDate": true,
+      "duration": 768
+    },
+    {
+      "id": "g7rWx18esg0",
+      "title": "MY FAV LENS is $60— why everyone needs this cheap lens",
+      "date": "2020-11-30",
+      "approximateDate": true,
+      "duration": 618
+    },
+    {
+      "id": "Gay-oYR-Y8I",
+      "title": "MAKE UGLY LOCATIONS CINEMATIC",
+      "date": "2020-11-30",
+      "approximateDate": true,
+      "duration": 395
+    },
+    {
+      "id": "GHOsQnMmVH0",
+      "title": "CINEMATIC SHOOTING GUIDE PART 2: LIGHTING",
+      "date": "2020-11-30",
+      "approximateDate": true,
+      "duration": 746
+    },
+    {
+      "id": "Hx1I0YKLEg4",
+      "title": "How To Approach Documentary Shooting",
+      "date": "2020-11-30",
+      "approximateDate": true,
+      "duration": 288
+    },
+    {
+      "id": "ieiQwHqQNic",
+      "title": "20 MIN WORKOUT FOR PHOTOGRAPHERS AND CAMERAMAN (or camera-woman!) with PinhoCalistenia!",
+      "date": "2020-11-30",
+      "approximateDate": true,
+      "duration": 724
+    },
+    {
+      "id": "iPk_UqIlfXk",
+      "title": "CAMERA TIPS TO SHOOT BETTER VIDEO: Why Your Event/ReCap Videos Might Suck (Meze Giveaway Announced!)",
+      "date": "2020-11-30",
+      "approximateDate": true,
+      "duration": 683
+    },
+    {
+      "id": "JbwcOaajkjQ",
+      "title": "The BEST way to level up your film: SOUND DESIGN",
+      "date": "2020-11-30",
+      "approximateDate": true,
+      "duration": 1046
+    },
+    {
+      "id": "JE9HsUS2-4Q",
+      "title": "CANON R5. SHOULD SONY USERS SWITCH? My Thoughts and Footage Comparison Vs Sony",
+      "date": "2020-11-30",
+      "approximateDate": true,
+      "duration": 660
+    },
+    {
+      "id": "KberWhBAtho",
+      "title": "QUICK EDITING TIPS: Get Unstuck In Tough Edits",
+      "date": "2020-11-30",
+      "approximateDate": true,
+      "duration": 586
+    },
+    {
+      "id": "NCN8b1MvBGU",
+      "title": "Make Your First Film: MUST WATCH for Documentary Filmmaking",
+      "date": "2020-11-30",
+      "approximateDate": true,
+      "duration": 497
+    },
+    {
+      "id": "o5f5c_7isbw",
+      "title": "TOP DOCUMENTARY INTERVIEW TIPS: How to Get Better, Deeper Responses",
+      "date": "2020-11-30",
+      "approximateDate": true,
+      "duration": 485
+    },
+    {
+      "id": "ODsk75XpEKA",
+      "title": "SONY FX6 REVIEW: Best All Around Cinema Camera?",
+      "date": "2020-11-30",
+      "approximateDate": true,
+      "duration": 749
+    },
+    {
+      "id": "OQRirUkofwo",
+      "title": "FULL FRAME vs S35 LENS GUIDE: The Ultimate lens showdown",
+      "date": "2020-11-30",
+      "approximateDate": true,
+      "duration": 416
+    },
+    {
+      "id": "Psxd3ydYC2E",
+      "title": "SIMPLE, EFFECTIVE EDITING TIPS: Documentary & Film Editing",
+      "date": "2020-11-30",
+      "approximateDate": true,
+      "duration": 984
+    },
+    {
+      "id": "sTBI9xLcFks",
+      "title": "DOCUMENTARY FILMING TIPS & GIMBAL GIVEAWAY!",
+      "date": "2020-11-30",
+      "approximateDate": true,
+      "duration": 621
+    },
+    {
+      "id": "u3_yp3YbbEg",
+      "title": "PERFECT Skin Tone EVERYTIME: One Quick Trick",
+      "date": "2020-11-30",
+      "approximateDate": true,
+      "duration": 472
+    },
+    {
+      "id": "vhYk297K6rc",
+      "title": "Why I Use A $10 lens on a $10K Camera. ALSO HUGE ANNOUNCEMENT!",
+      "date": "2020-11-30",
+      "approximateDate": true,
+      "duration": 393
+    },
+    {
+      "id": "w0x-VwZOw_8",
+      "title": "DOCUMENTARY 101. Breaking Down Your Films",
+      "date": "2020-11-30",
+      "approximateDate": true,
+      "duration": 1009
+    },
+    {
+      "id": "y7AKKqb8Wrs",
+      "title": "WHY I BOUGHT A #FX9 and not a #C500MKII",
+      "date": "2020-11-30",
+      "approximateDate": true,
+      "duration": 774
+    },
+    {
+      "id": "YmQfPHLCjdg",
+      "title": "How To Make A Documentary: The Overlooked Basics of Filmmaking",
+      "date": "2020-11-30",
+      "approximateDate": true,
+      "duration": 449
+    },
+    {
+      "id": "zsIlMcq7Wk8",
+      "title": "SONY FX6: DID WE OVER HYPE IT? Footage deep dive",
+      "date": "2020-11-30",
+      "approximateDate": true,
+      "duration": 928
+    },
+    {
+      "id": "_PjdV1XBxOQ",
+      "title": "CINEMATIC LIGHTING (Without Lights!): Why I Often Don't Use Lights",
+      "date": "2019-11-30",
+      "approximateDate": true,
+      "duration": 631
+    },
+    {
+      "id": "-js9oJfDynA",
+      "title": "HOW TO GET CLIENTS? Film/Photo",
+      "date": "2019-11-30",
+      "approximateDate": true,
+      "duration": 594
+    },
+    {
+      "id": "3CszoPoDDoU",
+      "title": "How To Pitch Your FILM",
+      "date": "2019-11-30",
+      "approximateDate": true,
+      "duration": 445
+    },
+    {
+      "id": "3ven3dLdbXk",
+      "title": "CINEMATIC TIPS FOR GIMBALS: Mistakes everyone makes",
+      "date": "2019-11-30",
+      "approximateDate": true,
+      "duration": 779
+    },
+    {
+      "id": "4Q6UGysCqqo",
+      "title": "WORKING WITH ACTORS: PRO TIPS",
+      "date": "2019-11-30",
+      "approximateDate": true,
+      "duration": 453
+    },
+    {
+      "id": "7pmv0uoGMqs",
+      "title": "MUSIC VIDEO TIPS & BEHIND THE SCENES",
+      "date": "2019-11-30",
+      "approximateDate": true,
+      "duration": 613
+    },
+    {
+      "id": "c5xwfZQWpK4",
+      "title": "Is VR Dead??",
+      "date": "2019-11-30",
+      "approximateDate": true,
+      "duration": 497
+    },
+    {
+      "id": "c8B0RZ6nEnE",
+      "title": "DOCUMENTARY FILMMAKING TIPS",
+      "date": "2019-11-30",
+      "approximateDate": true,
+      "duration": 746
+    },
+    {
+      "id": "CkUQlTRAESA",
+      "title": "Family of Things - Harm (Official Music Video)",
+      "date": "2019-11-30",
+      "approximateDate": true,
+      "duration": 245
+    },
+    {
+      "id": "DGy6jaGq53A",
+      "title": "FREE FILMMAKING TIPS: How to STOP Shooting BORING Movies",
+      "date": "2019-11-30",
+      "approximateDate": true,
+      "duration": 630
+    },
+    {
+      "id": "EJG-Rvz_nNY",
+      "title": "No Country Is An Island - TRAILER",
+      "date": "2019-11-30",
+      "approximateDate": true,
+      "duration": 91
+    },
+    {
+      "id": "eWD4q5wSkdk",
+      "title": "Make CHEAP cameras more CINEMATIC",
+      "date": "2019-11-30",
+      "approximateDate": true,
+      "duration": 545
+    },
+    {
+      "id": "eYMr8dkx7kA",
+      "title": "PRO TIP: This Will Change Your Cinematography",
+      "date": "2019-11-30",
+      "approximateDate": true,
+      "duration": 579
+    },
+    {
+      "id": "hqUuHCnVPMk",
+      "title": "DOCUMENTARY FILMMAKING: What You Need To Know First",
+      "date": "2019-11-30",
+      "approximateDate": true,
+      "duration": 816
+    },
+    {
+      "id": "ibhUTk00f7s",
+      "title": "Q&A - HOW TO BE CREATIVE? AND MORE",
+      "date": "2019-11-30",
+      "approximateDate": true,
+      "duration": 604
+    },
+    {
+      "id": "jKHCmNyUBvU",
+      "title": "CINEMATIC TIPS: What Most YouTubers Get Wrong",
+      "date": "2019-11-30",
+      "approximateDate": true,
+      "duration": 535
+    },
+    {
+      "id": "Jl48x-ZzMfk",
+      "title": "MAKING A DOCUMENTARY: Sri Lanka Vlog #1",
+      "date": "2019-11-30",
+      "approximateDate": true,
+      "duration": 790
+    },
+    {
+      "id": "jxVzkLPyym4",
+      "title": "QUICK EDITING TIPS from the Pros",
+      "date": "2019-11-30",
+      "approximateDate": true,
+      "duration": 507
+    },
+    {
+      "id": "LdrWf7mq9Qg",
+      "title": "SHOOT BETTER HANDHELD: Tips other than “shoot 60fps\"",
+      "date": "2019-11-30",
+      "approximateDate": true,
+      "duration": 878
+    },
+    {
+      "id": "lslNErKboQE",
+      "title": "ONE PRO TIP to change your PHOTO GAME with Benjamin Hardman",
+      "date": "2019-11-30",
+      "approximateDate": true,
+      "duration": 668
+    },
+    {
+      "id": "LXM454t6e1Y",
+      "title": "Drone Flying in Pouring Rain. Why you should do pre-production",
+      "date": "2019-11-30",
+      "approximateDate": true,
+      "duration": 527
+    },
+    {
+      "id": "Mi9MGQ2_1tE",
+      "title": "Before You Shoot: DO THIS ONE THING (or three things)",
+      "date": "2019-11-30",
+      "approximateDate": true,
+      "duration": 529
+    },
+    {
+      "id": "nzVN2dV6yEQ",
+      "title": "MAKING YOUR FILM BETTER: Sri Lanka Vlog #2",
+      "date": "2019-11-30",
+      "approximateDate": true,
+      "duration": 773
+    },
+    {
+      "id": "OgKLQTLyE9g",
+      "title": "Quit Your Job/Film School?",
+      "date": "2019-11-30",
+      "approximateDate": true,
+      "duration": 731
+    },
+    {
+      "id": "PQBGonFO9ZY",
+      "title": "NAIL YOUR MANUAL FOCUS - Why You Shouldn't Autofocus",
+      "date": "2019-11-30",
+      "approximateDate": true,
+      "duration": 486
+    },
+    {
+      "id": "v62B5DELG5k",
+      "title": "How to Make a DOCUMENTARY",
+      "date": "2019-11-30",
+      "approximateDate": true,
+      "duration": 817
+    },
+    {
+      "id": "VDA8nRbMUrY",
+      "title": "Shoot Your First Movie NOW",
+      "date": "2019-11-30",
+      "approximateDate": true,
+      "duration": 592
+    },
+    {
+      "id": "wDPBBF_PNPo",
+      "title": "Starting a Business Can Get Crazy || Hanging with Baddies & Cops Founder",
+      "date": "2019-11-30",
+      "approximateDate": true,
+      "duration": 683
+    },
+    {
+      "id": "X_bUBIabr14",
+      "title": "SHOOT BETTER B-ROLL ft. Matti Haapoja",
+      "date": "2019-11-30",
+      "approximateDate": true,
+      "duration": 474
+    },
+    {
+      "id": "hMl0vkurxdI",
+      "title": "Why I launched a YouTube Channel??",
+      "date": "2018-11-30",
+      "approximateDate": true,
+      "duration": 232
+    },
+    {
+      "id": "kQLUF1Q4zLU",
+      "title": "Does your film idea SUCK?",
+      "date": "2018-11-30",
+      "approximateDate": true,
+      "duration": 464
+    },
+    {
+      "id": "mq4Cfpo2JPA",
+      "title": "The Journey",
+      "date": "2018-11-30",
+      "approximateDate": true,
+      "duration": 162
+    },
+    {
+      "id": "ntPuykmVLiE",
+      "title": "How a Tampon Commercial Landed Me a NIKE Spot",
+      "date": "2018-11-30",
+      "approximateDate": true,
+      "duration": 463
+    },
+    {
+      "id": "yXIvPxKG6uM",
+      "title": "My FAVOURITE Lighting Technique",
+      "date": "2018-11-30",
+      "approximateDate": true,
+      "duration": 444
+    }
+  ]
+}
