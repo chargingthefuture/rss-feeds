@@ -22,7 +22,7 @@ it is the same text the site's front page shows.
 ## Channels
 
 <!-- channels:start -->
-63 channels. Written from `channels/` by `pnpm readme`; do not edit by hand.
+64 channels. Written from `channels/` by `pnpm readme`; do not edit by hand.
 
 | Slug | Channel | Feed cut before | On /watch/ | Feed |
 |---|---|---|---|---|
@@ -54,6 +54,7 @@ it is the same text the site's front page shows.
 | `growwithjo` | https://www.youtube.com/@growwithjo | 2023-12-31 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/growwithjo.xml |
 | `howtocooksmarter` | https://www.youtube.com/@HowToCookSmarter | 2024-09-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/howtocooksmarter.xml |
 | `jeremyethier` | https://www.youtube.com/@JeremyEthier | 2024-09-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/jeremyethier.xml |
+| `joey-helms` | https://www.youtube.com/@Joey_Helms | 2026-11-29 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/joey-helms.xml |
 | `jumpropedudes` | https://www.youtube.com/@JumpRopeDudes | 2024-09-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/jumpropedudes.xml |
 | `karaandnate` | https://www.youtube.com/@KaraandNate | 2024-10-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/karaandnate.xml |
 | `lastweektonight` | https://www.youtube.com/@LastWeekTonight | 2024-10-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/lastweektonight.xml |
