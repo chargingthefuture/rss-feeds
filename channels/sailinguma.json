@@ -2,9 +2,16 @@
   "slug": "sailinguma",
   "name": "sailinguma",
   "channelUrl": "https://www.youtube.com/@SailingUma",
-  "collectedAt": "2026-11-22",
+  "collectedAt": "2026-11-29",
   "cutoff": "2024-10-01",
   "videos": [
+    {
+      "id": "rFAFrA7aJ0k",
+      "title": "Our Electric Boat VS Lightning: The One Fix That Matters Most.",
+      "date": "2026-11-24",
+      "approximateDate": true,
+      "duration": 1675
+    },
     {
       "id": "WS2e1_5V5ec",
       "title": "Finally Launching Our Sailboat After a 3 Year Rebuild | Step 500",

@@ -2,9 +2,30 @@
   "slug": "thedailyshow",
   "name": "thedailyshow",
   "channelUrl": "https://www.youtube.com/@TheDailyShow",
-  "collectedAt": "2026-11-22",
+  "collectedAt": "2026-11-29",
   "cutoff": "2024-10-01",
   "videos": [
+    {
+      "id": "8ahMVU2Rndw",
+      "title": "Black Friday Sales Bring Out the Worst in Humanity | The Daily Show",
+      "date": "2026-11-28",
+      "approximateDate": true,
+      "duration": 768
+    },
+    {
+      "id": "QzLKDL651yI",
+      "title": "30 F**king Years of Thanksgiving Bits: Jordan Klepper & Grace Kuhlenschmidt Dig In | The Daily Show",
+      "date": "2026-11-27",
+      "approximateDate": true,
+      "duration": 2253
+    },
+    {
+      "id": "EqwH_J3CalM",
+      "title": "The True Meaning of Thanksgiving: Family, Fox News Scandals & Pardoned Turkeys | The Daily Show",
+      "date": "2026-11-26",
+      "approximateDate": true,
+      "duration": 817
+    },
     {
       "id": "_wN_Cw2V8SU",
       "title": "Jon Stewart on Unregulated AI & Michael Kosta on Tech Outages and Trump's APEC Nap | The Daily Show",

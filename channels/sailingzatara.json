@@ -2,9 +2,16 @@
   "slug": "sailingzatara",
   "name": "sailingzatara",
   "channelUrl": "https://www.youtube.com/@SailingZatara",
-  "collectedAt": "2026-11-22",
+  "collectedAt": "2026-11-29",
   "cutoff": "2024-10-01",
   "videos": [
+    {
+      "id": "rGQu1OlejHk",
+      "title": "Doomsday Prepping & Off Grid Living (Keith Unfiltered)",
+      "date": "2026-11-27",
+      "approximateDate": true,
+      "duration": 1137
+    },
     {
       "id": "pdwblysFDTE",
       "title": "The Next Chapter (Seriously?!)",

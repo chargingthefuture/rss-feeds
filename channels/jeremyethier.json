@@ -2,9 +2,16 @@
   "slug": "jeremyethier",
   "name": "jeremyethier",
   "channelUrl": "https://www.youtube.com/@JeremyEthier",
-  "collectedAt": "2026-11-22",
+  "collectedAt": "2026-11-29",
   "cutoff": "2024-09-01",
   "videos": [
+    {
+      "id": "XblH73bzh3g",
+      "title": "Should You Bulk Or Cut? (TWINS EXPERIMENT)",
+      "date": "2026-11-29",
+      "approximateDate": true,
+      "duration": 1246
+    },
     {
       "id": "C-KqNLIKrXM",
       "title": "It’s Tough, But Burns Fat 4x Faster Than 10K Steps/Day",

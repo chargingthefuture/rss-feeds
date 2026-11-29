@@ -2,9 +2,16 @@
   "slug": "michael-girdley",
   "name": "michael-girdley",
   "channelUrl": "https://www.youtube.com/@Michael-Girdley",
-  "collectedAt": "2026-11-27",
+  "collectedAt": "2026-11-29",
   "cutoff": "2026-11-26",
   "videos": [
+    {
+      "id": "9o0Et-oTy-4",
+      "title": "The strange collapse of America’s wine industry",
+      "date": "2026-11-29",
+      "approximateDate": true,
+      "duration": 1139
+    },
     {
       "id": "8NahkJCDdRI",
       "title": "The Playstation exists because of… Nintendo?!",

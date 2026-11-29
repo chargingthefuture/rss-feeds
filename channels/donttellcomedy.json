@@ -2,9 +2,23 @@
   "slug": "donttellcomedy",
   "name": "donttellcomedy",
   "channelUrl": "https://www.youtube.com/@DontTellComedy",
-  "collectedAt": "2026-11-22",
+  "collectedAt": "2026-11-29",
   "cutoff": "2024-10-01",
   "videos": [
+    {
+      "id": "q7_6eRYtfaM",
+      "title": "2 Hours of Viral Comedy (Pt. 2) | Stand Up Comedy Compilation",
+      "date": "2026-11-27",
+      "approximateDate": true,
+      "duration": 7811
+    },
+    {
+      "id": "2CmRK88vIHk",
+      "title": "My Dad Wasn’t Murdered? | Ashley Monique | Stand Up Comedy",
+      "date": "2026-11-25",
+      "approximateDate": true,
+      "duration": 613
+    },
     {
       "id": "4EHRqje1DQ0",
       "title": "Smoke If Ya Got 'Em | Adam Gilbert | Stand Up Comedy Special",

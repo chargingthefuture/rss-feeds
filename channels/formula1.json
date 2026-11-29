@@ -2,9 +2,156 @@
   "slug": "formula1",
   "name": "formula1",
   "channelUrl": "https://www.youtube.com/@formula1",
-  "collectedAt": "2026-11-22",
+  "collectedAt": "2026-11-29",
   "cutoff": "2024-09-01",
   "videos": [
+    {
+      "id": "anlcXfpWliA",
+      "title": "The Biggest Upgrades & The 27 Lap Tyre Limit In Qatar | F1 TV Tech Talk",
+      "date": "2026-11-29",
+      "approximateDate": true,
+      "duration": 610
+    },
+    {
+      "id": "fHBZtHFSMUA",
+      "title": "FP1 Highlights | 2026 Qatar Grand Prix",
+      "date": "2026-11-29",
+      "approximateDate": true,
+      "duration": 263
+    },
+    {
+      "id": "ZZ4ZgM25j1g",
+      "title": "FP2 Highlights | 2026 Qatar Grand Prix",
+      "date": "2026-11-29",
+      "approximateDate": true,
+      "duration": 313
+    },
+    {
+      "id": "_qugJO9lRNM",
+      "title": "Weekend Warm-Up | 2026 Qatar Grand Prix",
+      "date": "2026-11-28",
+      "approximateDate": true,
+      "duration": 1834
+    },
+    {
+      "id": "8Usm-RFajMg",
+      "title": "The F1 Celebrity LEGO Race in Full",
+      "date": "2026-11-28",
+      "approximateDate": true,
+      "duration": 720
+    },
+    {
+      "id": "lobUp4hj2ts",
+      "title": "Drivers React To Qualifying | 2026 Qatar Grand Prix",
+      "date": "2026-11-28",
+      "approximateDate": true,
+      "duration": 635
+    },
+    {
+      "id": "mb1RWU3tOvU",
+      "title": "FP3 Highlights | 2026 Qatar Grand Prix",
+      "date": "2026-11-28",
+      "approximateDate": true,
+      "duration": 270
+    },
+    {
+      "id": "NVsNdu1x8Is",
+      "title": "Drivers Look Ahead To Race Weekend | 2026 Qatar Grand Prix",
+      "date": "2026-11-28",
+      "approximateDate": true,
+      "duration": 842
+    },
+    {
+      "id": "OQDj5JHk_lQ",
+      "title": "George Russell's Pole Lap | 2026 Qatar Grand Prix | Pirelli",
+      "date": "2026-11-28",
+      "approximateDate": true,
+      "duration": 113
+    },
+    {
+      "id": "v3qLQZmtEPA",
+      "title": "F2 Sprint Race Highlights | 2026 Qatar Grand Prix",
+      "date": "2026-11-28",
+      "approximateDate": true,
+      "duration": 494
+    },
+    {
+      "id": "XgIpc_kWIwo",
+      "title": "Qualifying Highlights | 2026 Qatar Grand Prix",
+      "date": "2026-11-28",
+      "approximateDate": true,
+      "duration": 498
+    },
+    {
+      "id": "fz5b6oGAByk",
+      "title": "Extended Highlights | 2023 Qatar Grand Prix",
+      "date": "2026-11-27",
+      "approximateDate": true,
+      "duration": 1168
+    },
+    {
+      "id": "GVCXR9-rjqQ",
+      "title": "Lewis & Charles Stunned By CRAZY Magic In Las Vegas!",
+      "date": "2026-11-27",
+      "approximateDate": true,
+      "duration": 778
+    },
+    {
+      "id": "Wl9M2GPznug",
+      "title": "Chasing The Dream | Behind The Scenes F2 | 2026 Bonus Episode!",
+      "date": "2026-11-27",
+      "approximateDate": true,
+      "duration": 781
+    },
+    {
+      "id": "AKj988BzavM",
+      "title": "Jack Whitehall: ‘Stirring Up’ Rivalries & Roasting F1 Drivers | F1 Beyond The Grid Podcast",
+      "date": "2026-11-26",
+      "approximateDate": true,
+      "duration": 2485
+    },
+    {
+      "id": "llLO5hoShFs",
+      "title": "How Max Won An Incredibly Complicated Race & More In Las Vegas | Jolyon Palmer's F1 TV Analysis",
+      "date": "2026-11-26",
+      "approximateDate": true,
+      "duration": 867
+    },
+    {
+      "id": "4AGemKdtLzk",
+      "title": "Max & George Reignite Rivalry & What Next For Ferrari? | Las Vegas GP Review | F1 Nation Podcast",
+      "date": "2026-11-25",
+      "approximateDate": true,
+      "duration": 2693
+    },
+    {
+      "id": "AEPr1TWEKhw",
+      "title": "Top 10 Onboards | 2026 Las Vegas Grand Prix | Qatar Airways",
+      "date": "2026-11-25",
+      "approximateDate": true,
+      "duration": 505
+    },
+    {
+      "id": "eRZpErDPLa4",
+      "title": "Radio Rewind | 2026 Las Vegas Grand Prix | Lenovo",
+      "date": "2026-11-25",
+      "approximateDate": true,
+      "duration": 1047
+    },
+    {
+      "id": "z1S6WWWIP3w",
+      "title": "All THIRTY FIVE Lead Changes In Las Vegas!",
+      "date": "2026-11-25",
+      "approximateDate": true,
+      "duration": 676
+    },
+    {
+      "id": "eKgjER6mhys",
+      "title": "The Las Vegas LEGO Race!",
+      "date": "2026-11-24",
+      "approximateDate": true,
+      "duration": 236
+    },
     {
       "id": "3QgJip5ljEk",
       "title": "Drivers React To Qualifying | 2026 Las Vegas Grand Prix",

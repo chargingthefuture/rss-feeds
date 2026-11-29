@@ -2,9 +2,37 @@
   "slug": "vox",
   "name": "vox",
   "channelUrl": "https://www.youtube.com/@Vox",
-  "collectedAt": "2026-11-22",
+  "collectedAt": "2026-11-29",
   "cutoff": "2024-09-01",
   "videos": [
+    {
+      "id": "LOPbztZftWE",
+      "title": "Why Chris Van Hollen wants to replace Chuck Schumer | America, Actually",
+      "date": "2026-11-26",
+      "approximateDate": true,
+      "duration": 1453
+    },
+    {
+      "id": "X9hUgEy__ZE",
+      "title": "The paradox of Latino ICE agents",
+      "date": "2026-11-26",
+      "approximateDate": true,
+      "duration": 624
+    },
+    {
+      "id": "KeRRQsHc8z4",
+      "title": "You're allowed to change your dreams (ft Hank Green) | Best of Luck with Kyla Scanlon",
+      "date": "2026-11-25",
+      "approximateDate": true,
+      "duration": 3073
+    },
+    {
+      "id": "5E1XYAxTmvI",
+      "title": "Inside the mind of a hostage, from survival to forgiveness | The Gray Area",
+      "date": "2026-11-24",
+      "approximateDate": true,
+      "duration": 2780
+    },
     {
       "id": "BXaQkcD0BaU",
       "title": "How the Iran war accidentally boosted clean energy | The Gray Area",
