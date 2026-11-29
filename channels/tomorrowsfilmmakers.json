@@ -1,0 +1,667 @@
+{
+  "slug": "tomorrowsfilmmakers",
+  "name": "tomorrowsfilmmakers",
+  "channelUrl": "https://www.youtube.com/@TomorrowsFilmmakers",
+  "collectedAt": "2026-11-29",
+  "cutoff": "2024-09-01",
+  "videos": [
+    {
+      "id": "Dk7_BuTXCjc",
+      "title": "10 Filmmaking Tools I Wish I'd Bought Sooner",
+      "date": "2026-11-21",
+      "approximateDate": true,
+      "duration": 948
+    },
+    {
+      "id": "NVX2XC1yVlQ",
+      "title": "How To Edit a Cinematic Video | Full Beginner Workflow",
+      "date": "2026-10-30",
+      "approximateDate": true,
+      "duration": 3044
+    },
+    {
+      "id": "q13ZvU9HTJ8",
+      "title": "Master Lighting in 20 Minutes",
+      "date": "2026-10-30",
+      "approximateDate": true,
+      "duration": 1849
+    },
+    {
+      "id": "ZNRaBENrXzU",
+      "title": "I Tested the SmallRig TRIBEX PRO on a Real Film Shoot",
+      "date": "2026-10-30",
+      "approximateDate": true,
+      "duration": 885
+    },
+    {
+      "id": "avPyZLjWW4w",
+      "title": "I Filmed a Commercial with the Pocket 4 Pro",
+      "date": "2026-08-30",
+      "approximateDate": true,
+      "duration": 794
+    },
+    {
+      "id": "yiXSy99uPR4",
+      "title": "This ONE Button Makes iPhone Video Look Cinematic",
+      "date": "2026-08-30",
+      "approximateDate": true,
+      "duration": 657
+    },
+    {
+      "id": "NDovNp9gFG0",
+      "title": "How Bad Movies Actually Get Made",
+      "date": "2026-07-30",
+      "approximateDate": true,
+      "duration": 872
+    },
+    {
+      "id": "-vT1iYd8gek",
+      "title": "I Shot an Entire Commercial on ONE Battery",
+      "date": "2026-06-30",
+      "approximateDate": true,
+      "duration": 916
+    },
+    {
+      "id": "y7I2LRfBgL0",
+      "title": "How I Built The Ultimate YouTube Studio | Desky",
+      "date": "2026-06-30",
+      "approximateDate": true,
+      "duration": 2335
+    },
+    {
+      "id": "5yjcl6PqKQY",
+      "title": "This Is The Camera Rig Every Filmmaker Needs",
+      "date": "2026-05-30",
+      "approximateDate": true,
+      "duration": 782
+    },
+    {
+      "id": "9Q2Dl4yeZsk",
+      "title": "How Hollywood Killed the Oscars",
+      "date": "2026-03-30",
+      "approximateDate": true,
+      "duration": 675
+    },
+    {
+      "id": "PCSRsGgnN4k",
+      "title": "Will AI Replace Filmmakers?",
+      "date": "2026-01-30",
+      "approximateDate": true,
+      "duration": 1034
+    },
+    {
+      "id": "QrqEXPARA0Q",
+      "title": "Can We Film a COMMERCIAL With an iPhone 17?",
+      "date": "2025-12-30",
+      "approximateDate": true,
+      "duration": 557
+    },
+    {
+      "id": "dKCjWez5VXc",
+      "title": "What They Don’t Want You to Know About Streaming…",
+      "date": "2025-11-30",
+      "approximateDate": true,
+      "duration": 643
+    },
+    {
+      "id": "FXuYAp1eT0M",
+      "title": "Why Movie Budgets are SO HIGH and How to Fix Them",
+      "date": "2025-11-30",
+      "approximateDate": true,
+      "duration": 831
+    },
+    {
+      "id": "iGZ-WMrQ1DA",
+      "title": "Can You Shoot a Hollywood Movie on an iPhone?",
+      "date": "2025-11-30",
+      "approximateDate": true,
+      "duration": 438
+    },
+    {
+      "id": "IvEWgG6IEAw",
+      "title": "Should You Buy a 360 Camera? | Insta360 X5",
+      "date": "2025-11-30",
+      "approximateDate": true,
+      "duration": 782
+    },
+    {
+      "id": "MCb5ZjgTdrA",
+      "title": "Master Youtube in 20 Minutes",
+      "date": "2025-11-30",
+      "approximateDate": true,
+      "duration": 1672
+    },
+    {
+      "id": "sObiS0w61AA",
+      "title": "Master Vlogging in 20 Minutes",
+      "date": "2025-11-30",
+      "approximateDate": true,
+      "duration": 1405
+    },
+    {
+      "id": "WOTV96rp5rY",
+      "title": "How Movies Changed the World | The Complete History of Cinema",
+      "date": "2025-11-30",
+      "approximateDate": true,
+      "duration": 1372
+    },
+    {
+      "id": "h-MB0Sej9tQ",
+      "title": "Why Modern Movies Look So CLEAN and How To Fix Them",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 819
+    },
+    {
+      "id": "N2DJwSjX37U",
+      "title": "Are Studios Ruining Cinema or Are We to Blame?",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 1038
+    },
+    {
+      "id": "s5bYKk3XvMY",
+      "title": "How To Get a Blurry Background With ANY Camera",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 492
+    },
+    {
+      "id": "yV6et8-Utbs",
+      "title": "Master Photography in 20 Minutes",
+      "date": "2024-11-30",
+      "approximateDate": true,
+      "duration": 1385
+    },
+    {
+      "id": "4LDbloNewgk",
+      "title": "Master Mobile Filmmaking in 20 Minutes",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 1603
+    },
+    {
+      "id": "8s5pk2V-ibQ",
+      "title": "Gatorade | Weakness Into Power",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 121
+    },
+    {
+      "id": "dtA5_UlUeSQ",
+      "title": "Can We Film a WEDDING With an iPhone 15?",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 1192
+    },
+    {
+      "id": "F5DS5VQEWZM",
+      "title": "We Filmed a Gatorade Commercial With a $100 Camera",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 1157
+    },
+    {
+      "id": "FG1oDmfR4CE",
+      "title": "Full Engagement Photoshoot // Job Shadow",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 1258
+    },
+    {
+      "id": "grgrwVqTyh8",
+      "title": "Canon vs Sony // Which Brand is Better?",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 1724
+    },
+    {
+      "id": "kBrjJ04GUxA",
+      "title": "10 Things to Check BEFORE Pressing Record",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 964
+    },
+    {
+      "id": "oVHODKGeaDc",
+      "title": "Premiere Pro vs DaVinci Resolve // Should You Switch?",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 1292
+    },
+    {
+      "id": "QN03TCChops",
+      "title": "Can We Use an Insta360 For Cinematic Filmmaking?  (Insta360 One RS 1-Inch)",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 864
+    },
+    {
+      "id": "sSQm4wz5V_U",
+      "title": "Why Your Vertical Content SUCKS and How to Fix It",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 773
+    },
+    {
+      "id": "ze8GLqmoS8c",
+      "title": "$100,000 Tesla vs $100 Toy | Cinematic Car Challenge",
+      "date": "2023-11-30",
+      "approximateDate": true,
+      "duration": 1169
+    },
+    {
+      "id": "_r6Ex7FZRec",
+      "title": "Hacking Your Camera To Shoot More Efficiently",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 755
+    },
+    {
+      "id": "-RMTKULd240",
+      "title": "Lens Filters 101 | Top 5 Filters You Need To Buy",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 1007
+    },
+    {
+      "id": "5Ip08shhcLw",
+      "title": "The CRAZIEST Monitor We've Ever Used | LG Dual Up",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 591
+    },
+    {
+      "id": "6RAVCzd0MZw",
+      "title": "Can We Film a WEDDING With an iPhone 13?",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 1223
+    },
+    {
+      "id": "cKGDn6qAV2c",
+      "title": "Master DaVinci Resolve in 20 Minutes | Tomorrow's Filmmakers",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 1526
+    },
+    {
+      "id": "dXy3UOIXzIw",
+      "title": "Is NIKON Making a Comeback With Video? - Nikon Z9",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 923
+    },
+    {
+      "id": "InKbs0B0jgE",
+      "title": "TOP 6 NATURAL Transitions | Tomorrow's Filmmakers",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 850
+    },
+    {
+      "id": "J66MFjo2yj4",
+      "title": "How to Get The Correct Focus WITHOUT AF - Job Shadow",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 925
+    },
+    {
+      "id": "l1BE3Bgsop0",
+      "title": "What Gimbal Should You Buy? | Cheap vs Expensive",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 654
+    },
+    {
+      "id": "L2QBkp_cF9Y",
+      "title": "Master Your Lenses in 20 Minutes | Tomorrow's Filmmakers",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 1060
+    },
+    {
+      "id": "lG11kqHesVs",
+      "title": "The Most Fun Filmmaking Tool You Will Ever Use | OneWheel",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 574
+    },
+    {
+      "id": "NbP2XFPQKY4",
+      "title": "A Photographer's Guide to Videography",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 795
+    },
+    {
+      "id": "nHB8dYwFCCY",
+      "title": "Cinematic Weather For Filmmaking | 3 Best Times to Shoot",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 563
+    },
+    {
+      "id": "O9m-BrLu_oY",
+      "title": "Passive Income For Filmmakers | Make Money While You Sleep",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 818
+    },
+    {
+      "id": "od5OPWZc7K0",
+      "title": "The Ultimate Camera Brand Shootout | Canon R5 vs Sony A7SIII vs Panasonic GH6 vs Blackmagic 6K Pro",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 1975
+    },
+    {
+      "id": "pwRZfCNQz_Y",
+      "title": "10 Photography SECRETS You NEED To Know",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 1060
+    },
+    {
+      "id": "skzlVAFXTik",
+      "title": "Essential Film Equipment For Beginners (2022)",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 1044
+    },
+    {
+      "id": "UbiccASW970",
+      "title": "How to Get OUT of a CREATIVE Rut | Tomorrow's Filmmakers",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 728
+    },
+    {
+      "id": "wHco5hHgRlQ",
+      "title": "10 BUSINESS Tips Every Filmmaker MUST Know",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 1152
+    },
+    {
+      "id": "wq8wWwBaufI",
+      "title": "All About Tripods | Tomorrow's Filmmakers",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 437
+    },
+    {
+      "id": "ySJPe_VqHB8",
+      "title": "How To Fix Star Wars | From a Lifelong Fan",
+      "date": "2022-11-30",
+      "approximateDate": true,
+      "duration": 2014
+    },
+    {
+      "id": "0suVZjz3_Uw",
+      "title": "8 Steps to Cinematic Lighting | Tomorrow's Filmmakers",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 1122
+    },
+    {
+      "id": "12aBFBIkr08",
+      "title": "How to Become a Fulltime Filmmaker in 90 Days",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 906
+    },
+    {
+      "id": "3uTuhbLylmw",
+      "title": "10 Steps To Cinematic Travel Videos | Tomorrow's Filmmakers",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 1099
+    },
+    {
+      "id": "AY-My_ocP9A",
+      "title": "Master Your Drone in 15 Minutes | Tomorrow's Filmmakers",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 958
+    },
+    {
+      "id": "BwLkkwthW5c",
+      "title": "10 Things To Look For In Your FIRST Camera | Tomorrow's Filmmakers",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 1148
+    },
+    {
+      "id": "eK7hO_rJqmM",
+      "title": "Master Adobe Premiere Pro in 20 Minutes | Tomorrow's Filmmakers",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 1713
+    },
+    {
+      "id": "ExebCguDG7s",
+      "title": "8 Steps to Cinematic Movement | Tomorrow's Filmmakers",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 965
+    },
+    {
+      "id": "EXJlpbWe1Hg",
+      "title": "Build The Ultimate Editing Desk for $200! | Tomorrow's Filmmakers",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 976
+    },
+    {
+      "id": "FzfT2jono_U",
+      "title": "Cinematic Color in Storytelling | Tomorrow's Filmmakers",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 874
+    },
+    {
+      "id": "gxHoE963viw",
+      "title": "Top Gimbal Tips and Tricks | Tomorrow's Filmmakers",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 781
+    },
+    {
+      "id": "HTUjJoMNWqo",
+      "title": "Master Your Camera in 20 Minutes | Tomorrow's Filmmakers",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 1613
+    },
+    {
+      "id": "krZTwZRBwWo",
+      "title": "IMPROVE Your Videos With SOUND Design | Tomorrow's Filmmakers",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 581
+    },
+    {
+      "id": "KVBc2Pg81rw",
+      "title": "8 Steps to Cinematic Composition | Tomorrow's Filmmakers",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 943
+    },
+    {
+      "id": "nHzOuJ3l1tc",
+      "title": "Award Winning Online Film Course for $97!",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 439
+    },
+    {
+      "id": "Pykwckh0Acs",
+      "title": "RED vs iPhone | Turn Your SMARTPHONE Into a CINEMA Camera",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 1213
+    },
+    {
+      "id": "Rw8aY8EGieg",
+      "title": "8 Steps To Improve Your Audio | Tomorrow's Filmmakers",
+      "date": "2021-11-30",
+      "approximateDate": true,
+      "duration": 1398
+    },
+    {
+      "id": "j9xT_kQvOco",
+      "title": "Full Wedding Day Job Shadow | Tomorrow's Filmmakers",
+      "date": "2020-11-30",
+      "approximateDate": true,
+      "duration": 4082
+    },
+    {
+      "id": "sN86Z34L4Pk",
+      "title": "5 Steps to a Successful Film Business",
+      "date": "2020-11-30",
+      "approximateDate": true,
+      "duration": 1082
+    },
+    {
+      "id": "2xTOSiq1Pqw",
+      "title": "50mm Shootout - Which Lens is the Best?",
+      "date": "2019-11-30",
+      "approximateDate": true,
+      "duration": 1242
+    },
+    {
+      "id": "hkwWqqv5KqI",
+      "title": "How an 18 Year Old Grew His Film Business to Make $100,000+ a Year!",
+      "date": "2019-11-30",
+      "approximateDate": true,
+      "duration": 1185
+    },
+    {
+      "id": "rX9zIMFZSFo",
+      "title": "Bruce Marchiano Acting Cinema Course - Trailer",
+      "date": "2019-11-30",
+      "approximateDate": true,
+      "duration": 94
+    },
+    {
+      "id": "tCGNM15jvzs",
+      "title": "Acting 101 - How to Master Cold Readings",
+      "date": "2019-11-30",
+      "approximateDate": true,
+      "duration": 917
+    },
+    {
+      "id": "tnv3s2yYN6Y",
+      "title": "What to Charge For Your Video Work | Tomorrow's Filmmakers",
+      "date": "2019-11-30",
+      "approximateDate": true,
+      "duration": 808
+    },
+    {
+      "id": "_KT9mf-tarU",
+      "title": "Top Glidecam Tips and Tricks | Tomorrow's Filmmakers",
+      "date": "2018-11-30",
+      "approximateDate": true,
+      "duration": 688
+    },
+    {
+      "id": "BdPsyLtlamM",
+      "title": "Aspect Ratios | Tomorrow's Filmmakers",
+      "date": "2018-11-30",
+      "approximateDate": true,
+      "duration": 928
+    },
+    {
+      "id": "lIxwkn3faTg",
+      "title": "Announcement - Tomorrow's Filmmakers Cinema Course",
+      "date": "2018-11-30",
+      "approximateDate": true,
+      "duration": 352
+    },
+    {
+      "id": "MXReKI6hGa8",
+      "title": "Barrett Kaufman's Color Grading Cinema Course | Tomorrow's Filmmakers",
+      "date": "2018-11-30",
+      "approximateDate": true,
+      "duration": 63
+    },
+    {
+      "id": "AMRPluWNEqQ",
+      "title": "The Hero's Journey | Tomorrow's Filmmakers",
+      "date": "2017-11-30",
+      "approximateDate": true,
+      "duration": 772
+    },
+    {
+      "id": "i4A36FF1HII",
+      "title": "Canon C200 - Overview and Review",
+      "date": "2017-11-30",
+      "approximateDate": true,
+      "duration": 1288
+    },
+    {
+      "id": "SKCW-xwUtmQ",
+      "title": "C100 Mark II Review - Is It Still Worth It?",
+      "date": "2017-11-30",
+      "approximateDate": true,
+      "duration": 1150
+    },
+    {
+      "id": "-578C3gFepU",
+      "title": "Storyboarding - Tomorrow's Filmmakers",
+      "date": "2016-11-30",
+      "approximateDate": true,
+      "duration": 833
+    },
+    {
+      "id": "uH3LMmR2NNk",
+      "title": "Understanding Green Screen | Tomorrow's Filmmakers",
+      "date": "2016-11-30",
+      "approximateDate": true,
+      "duration": 421
+    },
+    {
+      "id": "w6iJ3p8mVDY",
+      "title": "DIY Slate Board | Tomorrow's Filmmakers",
+      "date": "2016-11-30",
+      "approximateDate": true,
+      "duration": 1275
+    },
+    {
+      "id": "0Tv6EXSqyZI",
+      "title": "How to Film a Fight Scene | Tomorrow's Filmmakers",
+      "date": "2015-11-30",
+      "approximateDate": true,
+      "duration": 664
+    },
+    {
+      "id": "r0JAB8jGE18",
+      "title": "The Importance of Music | Tomorrow's Filmmakers",
+      "date": "2015-11-30",
+      "approximateDate": true,
+      "duration": 569
+    },
+    {
+      "id": "RTTjz3w8PxM",
+      "title": "Making Your Gun Props Realistic | Tomorrow's Filmmakers",
+      "date": "2015-11-30",
+      "approximateDate": true,
+      "duration": 559
+    },
+    {
+      "id": "wU3gJd8BGBo",
+      "title": "Types of Shots | Tomorrow's Filmmakers",
+      "date": "2015-11-30",
+      "approximateDate": true,
+      "duration": 651
+    },
+    {
+      "id": "zlzuw3SvP9c",
+      "title": "Clocked | (A Short Action Film)",
+      "date": "2015-11-30",
+      "approximateDate": true,
+      "duration": 221
+    }
+  ]
+}
