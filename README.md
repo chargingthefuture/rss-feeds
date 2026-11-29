@@ -22,7 +22,7 @@ it is the same text the site's front page shows.
 ## Channels
 
 <!-- channels:start -->
-64 channels. Written from `channels/` by `pnpm readme`; do not edit by hand.
+63 channels. Written from `channels/` by `pnpm readme`; do not edit by hand.
 
 | Slug | Channel | Feed cut before | On /watch/ | Feed |
 |---|---|---|---|---|
@@ -33,7 +33,6 @@ it is the same text the site's front page shows.
 | `christitustechnical` | https://youtube.com/@ChrisTitusTechnical | 2024-10-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/christitustechnical.xml |
 | `clipchampcom` | https://www.youtube.com/@clipchampcom | 2024-09-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/clipchampcom.xml |
 | `colbertlateshow` | https://www.youtube.com/@ColbertLateShow | 2024-10-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/colbertlateshow.xml |
-| `dannoskill` | https://www.youtube.com/@DanNoSkill | 2024-11-28 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/dannoskill.xml |
 | `doctorly` | https://www.youtube.com/@Doctorly | 2024-10-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/doctorly.xml |
 | `donttellcomedy` | https://www.youtube.com/@DontTellComedy | 2024-10-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/donttellcomedy.xml |
 | `driver61` | https://www.youtube.com/@Driver61 | 2024-09-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/driver61.xml |
