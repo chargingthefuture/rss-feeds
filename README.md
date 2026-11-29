@@ -22,7 +22,7 @@ it is the same text the site's front page shows.
 ## Channels
 
 <!-- channels:start -->
-59 channels. Written from `channels/` by `pnpm readme`; do not edit by hand.
+60 channels. Written from `channels/` by `pnpm readme`; do not edit by hand.
 
 | Slug | Channel | Feed cut before | On /watch/ | Feed |
 |---|---|---|---|---|
@@ -81,6 +81,7 @@ it is the same text the site's front page shows.
 | `thedailyshow` | https://www.youtube.com/@TheDailyShow | 2024-10-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/thedailyshow.xml |
 | `theodd1sout` | https://www.youtube.com/@TheOdd1sOut | 2024-10-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/theodd1sout.xml |
 | `therealmarksmalls` | https://www.youtube.com/@therealmarksmalls | 2024-09-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/therealmarksmalls.xml |
+| `tilscience` | https://www.youtube.com/@tilscience | 2024-09-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/tilscience.xml |
 | `vox` | https://www.youtube.com/@Vox | 2024-09-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/vox.xml |
 | `wildlingsailing` | https://www.youtube.com/@WildlingSailing | 2024-10-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/wildlingsailing.xml |
 | `wired` | https://www.youtube.com/@WIRED | 2024-09-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/wired.xml |
