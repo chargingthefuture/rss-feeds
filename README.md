@@ -22,7 +22,7 @@ it is the same text the site's front page shows.
 ## Channels
 
 <!-- channels:start -->
-65 channels. Written from `channels/` by `pnpm readme`; do not edit by hand.
+66 channels. Written from `channels/` by `pnpm readme`; do not edit by hand.
 
 | Slug | Channel | Feed cut before | On /watch/ | Feed |
 |---|---|---|---|---|
@@ -44,6 +44,7 @@ it is the same text the site's front page shows.
 | `ericarhodescomedy` | https://www.youtube.com/@ericarhodescomedy | 2024-09-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/ericarhodescomedy.xml |
 | `expeditionevans` | https://www.youtube.com/@ExpeditionEvans | 2024-10-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/expeditionevans.xml |
 | `f1reverse` | https://www.youtube.com/@f1reverse | 2024-09-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/f1reverse.xml |
+| `f1withfranklin` | https://www.youtube.com/@F1WithFranklin | 2024-09-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/f1withfranklin.xml |
 | `filmcrux` | https://www.youtube.com/@FILMCRUX | 2024-09-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/filmcrux.xml |
 | `flashgitz` | https://www.youtube.com/@Flashgitz | 2024-10-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/flashgitz.xml |
 | `formula1` | https://www.youtube.com/@formula1 | 2024-09-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/formula1.xml |
