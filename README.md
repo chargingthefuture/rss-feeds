@@ -22,7 +22,7 @@ it is the same text the site's front page shows.
 ## Channels
 
 <!-- channels:start -->
-65 channels. Written from `channels/` by `pnpm readme`; do not edit by hand.
+66 channels. Written from `channels/` by `pnpm readme`; do not edit by hand.
 
 | Slug | Channel | Feed cut before | On /watch/ | Feed |
 |---|---|---|---|---|
@@ -63,6 +63,7 @@ it is the same text the site's front page shows.
 | `mercedesamgf1` | https://www.youtube.com/@MercedesAMGF1 | 2024-09-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/mercedesamgf1.xml |
 | `michael-girdley` | https://www.youtube.com/@Michael-Girdley | 2026-11-26 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/michael-girdley.xml |
 | `morganjay` | https://www.youtube.com/@morganjay | 2024-09-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/morganjay.xml |
+| `mrpaulxavier` | https://www.youtube.com/@MrPaulXavier | 2024-09-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/mrpaulxavier.xml |
 | `neoexplains` | https://www.youtube.com/@neoexplains | 2024-09-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/neoexplains.xml |
 | `netflixisajoke` | https://www.youtube.com/@netflixisajoke | 2024-10-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/netflixisajoke.xml |
 | `nicolasgrant` | https://www.youtube.com/@NicolasGrant | 2024-09-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/nicolasgrant.xml |
