@@ -22,7 +22,7 @@ it is the same text the site's front page shows.
 ## Channels
 
 <!-- channels:start -->
-66 channels. Written from `channels/` by `pnpm readme`; do not edit by hand.
+67 channels. Written from `channels/` by `pnpm readme`; do not edit by hand.
 
 | Slug | Channel | Feed cut before | On /watch/ | Feed |
 |---|---|---|---|---|
@@ -82,6 +82,7 @@ it is the same text the site's front page shows.
 | `sailinguma` | https://www.youtube.com/@SailingUma | 2024-10-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/sailinguma.xml |
 | `sailingzatara` | https://www.youtube.com/@SailingZatara | 2024-10-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/sailingzatara.xml |
 | `sebastiancomedy` | https://www.youtube.com/@sebastiancomedy | 2024-10-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/sebastiancomedy.xml |
+| `storyblocks` | https://www.youtube.com/@Storyblocks | 2024-09-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/storyblocks.xml |
 | `svdelos` | https://www.youtube.com/@svdelos | 2024-10-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/svdelos.xml |
 | `thedailyshow` | https://www.youtube.com/@TheDailyShow | 2024-10-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/thedailyshow.xml |
 | `theodd1sout` | https://www.youtube.com/@TheOdd1sOut | 2024-10-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/theodd1sout.xml |
