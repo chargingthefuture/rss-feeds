@@ -22,7 +22,7 @@ it is the same text the site's front page shows.
 ## Channels
 
 <!-- channels:start -->
-69 channels. Written from `channels/` by `pnpm readme`; do not edit by hand.
+70 channels. Written from `channels/` by `pnpm readme`; do not edit by hand.
 
 | Slug | Channel | Feed cut before | On /watch/ | Feed |
 |---|---|---|---|---|
@@ -92,6 +92,7 @@ it is the same text the site's front page shows.
 | `tilscience` | https://www.youtube.com/@tilscience | 2024-09-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/tilscience.xml |
 | `tomorrowsfilmmakers` | https://www.youtube.com/@TomorrowsFilmmakers | 2024-09-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/tomorrowsfilmmakers.xml |
 | `vox` | https://www.youtube.com/@Vox | 2024-09-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/vox.xml |
+| `wearetherace` | https://www.youtube.com/@WeAreTheRace | 2024-09-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/wearetherace.xml |
 | `wildlingsailing` | https://www.youtube.com/@WildlingSailing | 2024-10-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/wildlingsailing.xml |
 | `wired` | https://www.youtube.com/@WIRED | 2024-09-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/wired.xml |
 | `zachnoetowers` | https://www.youtube.com/@ZachNoeTowers | 2024-09-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/zachnoetowers.xml |
