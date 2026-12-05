@@ -22,7 +22,7 @@ it is the same text the site's front page shows.
 ## Channels
 
 <!-- channels:start -->
-70 channels. Written from `channels/` by `pnpm readme`; do not edit by hand.
+69 channels. Written from `channels/` by `pnpm readme`; do not edit by hand.
 
 | Slug | Channel | Feed cut before | On /watch/ | Feed |
 |---|---|---|---|---|
@@ -46,7 +46,6 @@ it is the same text the site's front page shows.
 | `f1reverse` | https://www.youtube.com/@f1reverse | 2024-09-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/f1reverse.xml |
 | `filmcrux` | https://www.youtube.com/@FILMCRUX | 2024-09-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/filmcrux.xml |
 | `flashgitz` | https://www.youtube.com/@Flashgitz | 2024-10-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/flashgitz.xml |
-| `formula1` | https://www.youtube.com/@formula1 | 2024-09-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/formula1.xml |
 | `formulaaddict` | https://www.youtube.com/@formulaaddict | 2024-09-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/formulaaddict.xml |
 | `garmin` | https://www.youtube.com/@Garmin | 2024-09-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/garmin.xml |
 | `garminretailtraining` | https://www.youtube.com/@GarminRetailTraining | 2024-09-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/garminretailtraining.xml |
