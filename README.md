@@ -22,7 +22,7 @@ it is the same text the site's front page shows.
 ## Channels
 
 <!-- channels:start -->
-68 channels. Written from `channels/` by `pnpm readme`; do not edit by hand.
+69 channels. Written from `channels/` by `pnpm readme`; do not edit by hand.
 
 | Slug | Channel | Feed cut before | On /watch/ | Feed |
 |---|---|---|---|---|
@@ -59,6 +59,7 @@ it is the same text the site's front page shows.
 | `karaandnate` | https://www.youtube.com/@KaraandNate | 2024-10-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/karaandnate.xml |
 | `lastweektonight` | https://www.youtube.com/@LastWeekTonight | 2024-10-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/lastweektonight.xml |
 | `learnonlinevideo` | https://www.youtube.com/@LearnOnlineVideo | 2024-09-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/learnonlinevideo.xml |
+| `madfit` | https://www.youtube.com/@MadFit | 2024-09-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/madfit.xml |
 | `markbone` | https://www.youtube.com/@markbone | 2024-09-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/markbone.xml |
 | `mercedesamgf1` | https://www.youtube.com/@MercedesAMGF1 | 2024-09-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/mercedesamgf1.xml |
 | `michael-girdley` | https://www.youtube.com/@Michael-Girdley | 2026-11-26 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/michael-girdley.xml |
