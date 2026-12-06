@@ -2,9 +2,16 @@
   "slug": "realtime",
   "name": "realtime",
   "channelUrl": "https://www.youtube.com/@RealTime",
-  "collectedAt": "2026-11-22",
+  "collectedAt": "2026-12-06",
   "cutoff": "2024-10-01",
   "videos": [
+    {
+      "id": "kgMCaDDHZUc",
+      "title": "Future Headlines: Winter 2026 Edition | Real Time with Bill Maher (HBO)",
+      "date": "2026-11-26",
+      "approximateDate": true,
+      "duration": 123
+    },
     {
       "id": "2xka88cA1TE",
       "title": "Overtime with Bill Maher: Oz the Mentalist, Bobby Pulido, Jacob Soboroff (HBO)",

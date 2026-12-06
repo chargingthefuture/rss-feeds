@@ -2,9 +2,16 @@
   "slug": "tomorrowsfilmmakers",
   "name": "tomorrowsfilmmakers",
   "channelUrl": "https://www.youtube.com/@TomorrowsFilmmakers",
-  "collectedAt": "2026-11-29",
+  "collectedAt": "2026-12-06",
   "cutoff": "2024-09-01",
   "videos": [
+    {
+      "id": "9645qxmMQ94",
+      "title": "Master Capcut in 20 Minutes",
+      "date": "2026-12-02",
+      "approximateDate": true,
+      "duration": 1716
+    },
     {
       "id": "Dk7_BuTXCjc",
       "title": "10 Filmmaking Tools I Wish I'd Bought Sooner",

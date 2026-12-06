@@ -2,9 +2,37 @@
   "slug": "wired",
   "name": "wired",
   "channelUrl": "https://www.youtube.com/@WIRED",
-  "collectedAt": "2026-11-26",
+  "collectedAt": "2026-12-06",
   "cutoff": "2024-09-01",
   "videos": [
+    {
+      "id": "XVKQ_jcAY_M",
+      "title": "Etiquette Expert Fact Checks AI Slop",
+      "date": "2026-12-06",
+      "approximateDate": true,
+      "duration": 1595
+    },
+    {
+      "id": "2C3Gg7IBxdg",
+      "title": "UK Prime Minister Andy Burnham Answers The Web’s Most Searched Questions",
+      "date": "2026-12-05",
+      "approximateDate": true,
+      "duration": 594
+    },
+    {
+      "id": "2QGqWdcGRQE",
+      "title": "Etiquette Expert Answers Holiday Etiquette Questions",
+      "date": "2026-12-03",
+      "approximateDate": true,
+      "duration": 1154
+    },
+    {
+      "id": "TmiuJgOS1BY",
+      "title": "Ex-NASA Scientist Debunks The Biggest Alien Myths",
+      "date": "2026-12-02",
+      "approximateDate": true,
+      "duration": 972
+    },
     {
       "id": "QAtTC0DFP74",
       "title": "Ben Stiller & Robert De Niro Answer The Web’s Most Searched Questions",

@@ -2,9 +2,23 @@
   "slug": "parlayrevival",
   "name": "parlayrevival",
   "channelUrl": "https://www.youtube.com/@ParlayRevival",
-  "collectedAt": "2026-11-22",
+  "collectedAt": "2026-12-06",
   "cutoff": "2024-10-01",
   "videos": [
+    {
+      "id": "MbjdFdKHyDQ",
+      "title": "Living On a Boat Is Really Testing Our Friendship 🤬 - (Episode 392)",
+      "date": "2026-12-01",
+      "approximateDate": true,
+      "duration": 1318
+    },
+    {
+      "id": "p4gZpTzYOsY",
+      "title": "A Typical Week Living FULL TIME On a Sailboat - (Episode 391)",
+      "date": "2026-11-24",
+      "approximateDate": true,
+      "duration": 1424
+    },
     {
       "id": "jLIEA9rzLXU",
       "title": "This STUPID mistake cost me $2000 - ( Episode 390)",

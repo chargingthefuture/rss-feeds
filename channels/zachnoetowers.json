@@ -2,9 +2,23 @@
   "slug": "zachnoetowers",
   "name": "zachnoetowers",
   "channelUrl": "https://www.youtube.com/@ZachNoeTowers",
-  "collectedAt": "2026-11-22",
+  "collectedAt": "2026-12-06",
   "cutoff": "2024-09-01",
   "videos": [
+    {
+      "id": "GCMLVTjLfZM",
+      "title": "\"SOLO SESH\" with ME",
+      "date": "2026-12-03",
+      "approximateDate": true,
+      "duration": 2229
+    },
+    {
+      "id": "Lhysp1QWQwI",
+      "title": "\"NAKED MOVIE NIGHTS\" with DR. RICHARD GREENE",
+      "date": "2026-11-26",
+      "approximateDate": true,
+      "duration": 3965
+    },
     {
       "id": "wQLb_hHCLEg",
       "title": "\"MISS CUMGENIALITY\" with JONAH WHEELER",

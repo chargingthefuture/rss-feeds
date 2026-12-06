@@ -2,9 +2,16 @@
   "slug": "epicurious",
   "name": "epicurious",
   "channelUrl": "https://www.youtube.com/@epicurious",
-  "collectedAt": "2026-11-27",
+  "collectedAt": "2026-12-06",
   "cutoff": "2024-09-01",
   "videos": [
+    {
+      "id": "qXIez7W_Sr0",
+      "title": "27 Chicken Hacks Every Home Cook Should Know | Epicurious 101",
+      "date": "2026-12-02",
+      "approximateDate": true,
+      "duration": 855
+    },
     {
       "id": "vYSzpes4Iio",
       "title": "Can 8 People Agree on Boxed Brownies? | Everybody Eats | Epicurious",

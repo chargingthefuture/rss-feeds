@@ -2,9 +2,121 @@
   "slug": "thedailyshow",
   "name": "thedailyshow",
   "channelUrl": "https://www.youtube.com/@TheDailyShow",
-  "collectedAt": "2026-11-22",
+  "collectedAt": "2026-12-06",
   "cutoff": "2024-10-01",
   "videos": [
+    {
+      "id": "SZBXuCEclp0",
+      "title": "Jon Stewart and The News Team on Schumer's Re-Election & Huang's Senate Grilling | The Daily Show",
+      "date": "2026-12-06",
+      "approximateDate": true,
+      "duration": 2600
+    },
+    {
+      "id": "0hPeVoH_GKU",
+      "title": "Jensen Huang Gets Roasted on Capitol Hill & Nvidia Needs an HR Department | The Daily Show",
+      "date": "2026-12-05",
+      "approximateDate": true,
+      "duration": 730
+    },
+    {
+      "id": "nZN5rNs_W74",
+      "title": "New MAGA Rep. Anthony Constantino Is on a Mission to Turn Gays Into Republicans | The Daily Show",
+      "date": "2026-12-05",
+      "approximateDate": true,
+      "duration": 444
+    },
+    {
+      "id": "OphVPcseXh8",
+      "title": "Robert Greene Taught Us Power, Seduction, & War. Now He’s Onto the Sublime | The Daily Show",
+      "date": "2026-12-05",
+      "approximateDate": true,
+      "duration": 907
+    },
+    {
+      "id": "cHkVk4y0kR8",
+      "title": "Congress Grills Jensen Huang for 12 Hours & John Wayne’s Name Stripped from Airport | The Daily Show",
+      "date": "2026-12-04",
+      "approximateDate": true,
+      "duration": 877
+    },
+    {
+      "id": "dshvOSFsGWg",
+      "title": "Syd on Producing Her Latest Solo Album “Beard” | The Daily Show",
+      "date": "2026-12-04",
+      "approximateDate": true,
+      "duration": 675
+    },
+    {
+      "id": "RTmRWa4ykCY",
+      "title": "Syd Performs \"Callin'\" | The Daily Show",
+      "date": "2026-12-04",
+      "approximateDate": true,
+      "duration": 184
+    },
+    {
+      "id": "bPDAorhq9fY",
+      "title": "Ko$ta Doing Business: A Very Merry Biz-Mas Cash-tacular! | The Daily Show",
+      "date": "2026-12-03",
+      "approximateDate": true,
+      "duration": 417
+    },
+    {
+      "id": "KnbVfcAqM4I",
+      "title": "Carrie Coon on Dancing to Freedom in “The Liberation” | The Daily Show",
+      "date": "2026-12-03",
+      "approximateDate": true,
+      "duration": 890
+    },
+    {
+      "id": "UUDSGKEiwsA",
+      "title": "Senate Dems Stick with Schumer, Knicks Blow Off Trump & Don Jr. Gets a Boo-Boo | The Daily Show",
+      "date": "2026-12-03",
+      "approximateDate": true,
+      "duration": 600
+    },
+    {
+      "id": "7Qvt1Rr-hlI",
+      "title": "Ava DuVernay Explains the 14th Amendment’s Relevance Today | The Daily Show",
+      "date": "2026-12-02",
+      "approximateDate": true,
+      "duration": 993
+    },
+    {
+      "id": "tlDIuljqDvw",
+      "title": "Jensen Huang Returns to Nvidia & Jon Stewart Asks Why Our Future Rests on AI CEOs | The Daily Show",
+      "date": "2026-12-02",
+      "approximateDate": true,
+      "duration": 1346
+    },
+    {
+      "id": "YmuHCbOi_bg",
+      "title": "Josh Johnson & Ronny Chieng Celebrate 30 F**king Years of Correspondent Comedy | The Daily Show",
+      "date": "2026-12-02",
+      "approximateDate": true,
+      "duration": 2378
+    },
+    {
+      "id": "8ahMVU2Rndw",
+      "title": "Black Friday Sales Bring Out the Worst in Humanity | The Daily Show",
+      "date": "2026-11-28",
+      "approximateDate": true,
+      "duration": 768
+    },
+    {
+      "id": "QzLKDL651yI",
+      "title": "30 F**king Years of Thanksgiving Bits: Jordan Klepper & Grace Kuhlenschmidt Dig In | The Daily Show",
+      "date": "2026-11-27",
+      "approximateDate": true,
+      "duration": 2253
+    },
+    {
+      "id": "EqwH_J3CalM",
+      "title": "The True Meaning of Thanksgiving: Family, Fox News Scandals & Pardoned Turkeys | The Daily Show",
+      "date": "2026-11-26",
+      "approximateDate": true,
+      "duration": 817
+    },
     {
       "id": "_wN_Cw2V8SU",
       "title": "Jon Stewart on Unregulated AI & Michael Kosta on Tech Outages and Trump's APEC Nap | The Daily Show",

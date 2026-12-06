@@ -2,9 +2,205 @@
   "slug": "brightsideofficial",
   "name": "brightsideofficial",
   "channelUrl": "https://www.youtube.com/@BRIGHTSIDEOFFICIAL",
-  "collectedAt": "2026-11-27",
+  "collectedAt": "2026-12-06",
   "cutoff": "2024-09-01",
   "videos": [
+    {
+      "id": "5yRqZkpTQX4",
+      "title": "Voyager Found Something Scary at the Edge of the Solar System",
+      "date": "2026-12-06",
+      "approximateDate": true,
+      "duration": 3334
+    },
+    {
+      "id": "ebHraZATtM4",
+      "title": "99.9% Chance of Life? Scientists Found a Mysterious Planet Near Earth",
+      "date": "2026-12-06",
+      "approximateDate": true,
+      "duration": 589
+    },
+    {
+      "id": "HLhomBjzoXY",
+      "title": "The Mariana Trench Is Swallowing the Ocean - Where Does All That Water Go?",
+      "date": "2026-12-06",
+      "approximateDate": true,
+      "duration": 588
+    },
+    {
+      "id": "RGym7SOW-qQ",
+      "title": "What’s Really Happening Now Beneath Yellowstone? The Explosions Explained",
+      "date": "2026-12-06",
+      "approximateDate": true,
+      "duration": 3373
+    },
+    {
+      "id": "VthjkjI4Z2A",
+      "title": "Scientists Found a 2-Billion-Year-Old Nuclear Reactor",
+      "date": "2026-12-06",
+      "approximateDate": true,
+      "duration": 1353
+    },
+    {
+      "id": "zYxXe1gi0cQ",
+      "title": "They Found Something Terrifying at the Bottom of Lake Tahoe",
+      "date": "2026-12-06",
+      "approximateDate": true,
+      "duration": 564
+    },
+    {
+      "id": "-n3c1BKe02w",
+      "title": "Scientists Fear a Massive Earthquake Is Building Beneath the Himalayas",
+      "date": "2026-12-05",
+      "approximateDate": true,
+      "duration": 1316
+    },
+    {
+      "id": "fbyrr5Z746o",
+      "title": "Scientists Detect Highest-Energy Particle Ever Seen on Earth",
+      "date": "2026-12-05",
+      "approximateDate": true,
+      "duration": 1306
+    },
+    {
+      "id": "S6P2KmUjgsY",
+      "title": "One Part of Africa Is Drifting Away - Toward India",
+      "date": "2026-12-05",
+      "approximateDate": true,
+      "duration": 3249
+    },
+    {
+      "id": "1AVNLrdptSU",
+      "title": "A Super El Niño Could Bring an Unprecedented Winter to the US",
+      "date": "2026-12-04",
+      "approximateDate": true,
+      "duration": 529
+    },
+    {
+      "id": "fYYFkF0Sjs8",
+      "title": "Scientists May Have Just Found Planet Nine",
+      "date": "2026-12-04",
+      "approximateDate": true,
+      "duration": 623
+    },
+    {
+      "id": "G4DtYWuJjiY",
+      "title": "California's Big Earthquake May Strike Earlier Than Predicted",
+      "date": "2026-12-04",
+      "approximateDate": true,
+      "duration": 3329
+    },
+    {
+      "id": "Z6-hBfRS55Q",
+      "title": "A Tiny Map Error That Put 100 Americans in the Wrong Country",
+      "date": "2026-12-04",
+      "approximateDate": true,
+      "duration": 865
+    },
+    {
+      "id": "0SOO1t2CvG4",
+      "title": "Why America's Most Perfect City Is Losing Everything",
+      "date": "2026-12-03",
+      "approximateDate": true,
+      "duration": 1279
+    },
+    {
+      "id": "lZ8eMT2dyK8",
+      "title": "Japan Built a Giant Underground Temple to Swallow Floods",
+      "date": "2026-12-03",
+      "approximateDate": true,
+      "duration": 588
+    },
+    {
+      "id": "rKCHClCQoZU",
+      "title": "NASA's New Moon Images Reveal What Looks Like an ALIEN Base",
+      "date": "2026-12-03",
+      "approximateDate": true,
+      "duration": 5306
+    },
+    {
+      "id": "iaAEoRoi1gg",
+      "title": "42 Amazing Things Your Body Does Without You Knowing",
+      "date": "2026-12-02",
+      "approximateDate": true,
+      "duration": 5487
+    },
+    {
+      "id": "QF0Yyswbot8",
+      "title": "Africans Were Building Skyscrapers Back in the Iron Age",
+      "date": "2026-12-02",
+      "approximateDate": true,
+      "duration": 1281
+    },
+    {
+      "id": "CjWH84VPAV4",
+      "title": "California’s Worst Nightmare: The Double Earthquake Threat Nobody Is Ready For!",
+      "date": "2026-12-01",
+      "approximateDate": true,
+      "duration": 5632
+    },
+    {
+      "id": "DMtxyp5hI70",
+      "title": "Megalodon Wasn't Just a Bigger Great White – Scientists Got It Wrong",
+      "date": "2026-12-01",
+      "approximateDate": true,
+      "duration": 1239
+    },
+    {
+      "id": "TXvdKP9KVfw",
+      "title": "Why Voyager 1 Has Never Crashed Into Anything in 49 Years",
+      "date": "2026-12-01",
+      "approximateDate": true,
+      "duration": 584
+    },
+    {
+      "id": "vlBY3p2VkDU",
+      "title": "The California Supervolcano Nobody Is Talking About (But They Should)",
+      "date": "2026-12-01",
+      "approximateDate": true,
+      "duration": 1296
+    },
+    {
+      "id": "BuHwU6jvAkE",
+      "title": "Why Coming Back from Mars Will Be Impossible",
+      "date": "2026-11-30",
+      "approximateDate": true,
+      "duration": 3119
+    },
+    {
+      "id": "DtlhTgXbpeQ",
+      "title": "Prehistoric Structures Never Mentioned in History Found in the Amazon!",
+      "date": "2026-11-30",
+      "approximateDate": true,
+      "duration": 539
+    },
+    {
+      "id": "gfZhrBdeuqE",
+      "title": "Earth’s Radiation Shield Just Faced an Unprecedented Electron Attack",
+      "date": "2026-11-30",
+      "approximateDate": true,
+      "duration": 1305
+    },
+    {
+      "id": "jBI8l9iCqG4",
+      "title": "Massive 8.1-Foot King Tides Hit the West Coast",
+      "date": "2026-11-30",
+      "approximateDate": true,
+      "duration": 1393
+    },
+    {
+      "id": "2ioYMWzNiA0",
+      "title": "How Is Dubai's Palm Jumeirah Not Sinking?",
+      "date": "2026-11-29",
+      "approximateDate": true,
+      "duration": 3314
+    },
+    {
+      "id": "gpT36T9NKGg",
+      "title": "Life in Andromeda Is Far Weirder Than We Imagined",
+      "date": "2026-11-29",
+      "approximateDate": true,
+      "duration": 559
+    },
     {
       "id": "3WP8ceZYAyU",
       "title": "The Oldest Shipwreck Ever Found – It Belongs to an Unknown Civilization",

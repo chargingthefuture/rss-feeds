@@ -2,9 +2,16 @@
   "slug": "growwithjo",
   "name": "growwithjo",
   "channelUrl": "https://www.youtube.com/@growwithjo",
-  "collectedAt": "2026-11-22",
+  "collectedAt": "2026-12-06",
   "cutoff": "2023-12-31",
   "videos": [
+    {
+      "id": "7dqj2niIpMo",
+      "title": "30 minute Feel Great Morning Dumbbell Challenge",
+      "date": "2026-12-01",
+      "approximateDate": true,
+      "duration": 1862
+    },
     {
       "id": "ZHB09YP2fMc",
       "title": "30 Min FAST Walk for Fat Loss | Walk the Weight Off!",
