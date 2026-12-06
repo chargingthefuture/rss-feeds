@@ -2,9 +2,16 @@
   "slug": "wearetherace",
   "name": "wearetherace",
   "channelUrl": "https://www.youtube.com/@WeAreTheRace",
-  "collectedAt": "2026-12-02",
+  "collectedAt": "2026-12-06",
   "cutoff": "2024-09-01",
   "videos": [
+    {
+      "id": "d-FeMxD_3j0",
+      "title": "How F1's new V8 rules are creating an engine customer silly season",
+      "date": "2026-12-03",
+      "approximateDate": true,
+      "duration": 694
+    },
     {
       "id": "a5U9H75Fx4o",
       "title": "Inside F1's boom - and what its future holds",

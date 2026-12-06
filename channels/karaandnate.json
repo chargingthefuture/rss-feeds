@@ -2,9 +2,16 @@
   "slug": "karaandnate",
   "name": "karaandnate",
   "channelUrl": "https://www.youtube.com/@KaraandNate",
-  "collectedAt": "2026-11-22",
+  "collectedAt": "2026-12-06",
   "cutoff": "2024-10-01",
   "videos": [
+    {
+      "id": "S7UTU-INa-U",
+      "title": "I Attempted the Taco Bell Ultra Marathon Challenge",
+      "date": "2026-12-06",
+      "approximateDate": true,
+      "duration": 1819
+    },
     {
       "id": "1-lMqXJGbEs",
       "title": "THIS IS HOW IT ENDED (Mongol Rally Finale)",

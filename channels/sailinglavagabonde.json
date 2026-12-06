@@ -2,9 +2,16 @@
   "slug": "sailinglavagabonde",
   "name": "sailinglavagabonde",
   "channelUrl": "https://www.youtube.com/@SailingLaVagabonde",
-  "collectedAt": "2026-11-22",
+  "collectedAt": "2026-12-06",
   "cutoff": "2024-10-01",
   "videos": [
+    {
+      "id": "NV_Yi0HVDhs",
+      "title": "Cracking Into It! Our Dream Home Build Begins…",
+      "date": "2026-11-25",
+      "approximateDate": true,
+      "duration": 2483
+    },
     {
       "id": "RMkZcDdKPqI",
       "title": "Our Family Home REVEALED! (Architectural Deep Dive)",
