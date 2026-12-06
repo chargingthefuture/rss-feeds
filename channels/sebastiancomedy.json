@@ -2,7 +2,7 @@
   "slug": "sebastiancomedy",
   "name": "sebastiancomedy",
   "channelUrl": "https://www.youtube.com/@sebastiancomedy",
-  "collectedAt": "2026-11-22",
+  "collectedAt": "2026-12-06",
   "cutoff": "2024-10-01",
   "titleFilter": {
     "include": "pete\\s+(&|and)\\s+sebastian",
@@ -10,6 +10,34 @@
     "minMinutes": 20
   },
   "videos": [
+    {
+      "id": "8pTHq-akOcE",
+      "title": "Sebastian Maniscalco – Nobody Knows How to Travel (Stand-Up Compilation)",
+      "date": "2026-12-05",
+      "approximateDate": true,
+      "duration": 282
+    },
+    {
+      "id": "z4ZkDse-rcM",
+      "title": "The Sebastian Maniscalco Show | Losing It But Still Likeable?",
+      "date": "2026-12-02",
+      "approximateDate": true,
+      "duration": 3420
+    },
+    {
+      "id": "0_wbx5IA-Zw",
+      "title": "We Got Company | Michael Rubin",
+      "date": "2026-11-26",
+      "approximateDate": true,
+      "duration": 3994
+    },
+    {
+      "id": "aCKISYeuM0c",
+      "title": "The Sebastian Maniscalco Show | Nick Turturro and Why We Shouldn't Buy a Restaurant",
+      "date": "2026-11-25",
+      "approximateDate": true,
+      "duration": 3368
+    },
     {
       "id": "czkyz8ZWdTM",
       "title": "The Sebastian Maniscalco Show | Tapping Out Of Second Grade Homework",

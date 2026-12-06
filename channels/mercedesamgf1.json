@@ -2,9 +2,16 @@
   "slug": "mercedesamgf1",
   "name": "mercedesamgf1",
   "channelUrl": "https://www.youtube.com/@MercedesAMGF1",
-  "collectedAt": "2026-12-02",
+  "collectedAt": "2026-12-06",
   "cutoff": "2024-09-01",
   "videos": [
+    {
+      "id": "cvW02g5gGLA",
+      "title": "The People Behind the Performance | PETRONAS Tech Series – EP 4: Capability",
+      "date": "2026-12-03",
+      "approximateDate": true,
+      "duration": 188
+    },
     {
       "id": "u5U3egJckV8",
       "title": "Racing Towards a Greener Future! 🌍 | PETRONAS Tech Series - Ep 3: Protecting Our Planet",

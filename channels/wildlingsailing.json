@@ -2,9 +2,16 @@
   "slug": "wildlingsailing",
   "name": "wildlingsailing",
   "channelUrl": "https://www.youtube.com/@WildlingSailing",
-  "collectedAt": "2026-11-22",
+  "collectedAt": "2026-12-06",
   "cutoff": "2024-10-01",
   "videos": [
+    {
+      "id": "zHNvKnRiLZo",
+      "title": "A Fungus Is Destroying My Boat... It Changes Everything.",
+      "date": "2026-11-29",
+      "approximateDate": true,
+      "duration": 1789
+    },
     {
       "id": "bmtjhW5NkHw",
       "title": "Everything I Need To Do Before Crossing the Atlantic",

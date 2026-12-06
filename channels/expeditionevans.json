@@ -2,9 +2,16 @@
   "slug": "expeditionevans",
   "name": "expeditionevans",
   "channelUrl": "https://www.youtube.com/@ExpeditionEvans",
-  "collectedAt": "2026-11-22",
+  "collectedAt": "2026-12-06",
   "cutoff": "2024-10-01",
   "videos": [
+    {
+      "id": "r92XCg4JZUY",
+      "title": "Latest in a Series of Fortunate Events (and sleepless nights) | EE 179",
+      "date": "2026-12-02",
+      "approximateDate": true,
+      "duration": 2487
+    },
     {
       "id": "CJ5L-kJ_RmA",
       "title": "Woke Up...And Nature Chose VIOLENCE ( aka LEAVE NOW!) | EE 178",

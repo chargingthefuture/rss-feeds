@@ -2,9 +2,16 @@
   "slug": "garminretailtraining",
   "name": "garminretailtraining",
   "channelUrl": "https://www.youtube.com/@GarminRetailTraining",
-  "collectedAt": "2026-11-27",
+  "collectedAt": "2026-12-06",
   "cutoff": "2024-09-01",
   "videos": [
+    {
+      "id": "tTUf-Ts5u8A",
+      "title": "Garmin 2026 Q4 Software Update",
+      "date": "2026-12-02",
+      "approximateDate": true,
+      "duration": 82
+    },
     {
       "id": "ibEL525hVyo",
       "title": "Which Garmin watch is best for you? – 2026 Edition",
