@@ -2,9 +2,37 @@
   "slug": "donttellcomedy",
   "name": "donttellcomedy",
   "channelUrl": "https://www.youtube.com/@DontTellComedy",
-  "collectedAt": "2026-12-06",
+  "collectedAt": "2026-12-13",
   "cutoff": "2024-10-01",
   "videos": [
+    {
+      "id": "4kpVh9ymGpE",
+      "title": "Full Don't Tell Comedy Show | Stand Up Comedy Compilation",
+      "date": "2026-12-13",
+      "approximateDate": true,
+      "duration": 7886
+    },
+    {
+      "id": "A8kD44JPsCQ",
+      "title": "Blessing People With Curse Words | Sean Grant | Stand Up Comedy",
+      "date": "2026-12-12",
+      "approximateDate": true,
+      "duration": 1502
+    },
+    {
+      "id": "DzTc7EGjrhY",
+      "title": "Where Are The Robots? | Bonnie McFarlane | Stand Up Comedy",
+      "date": "2026-12-10",
+      "approximateDate": true,
+      "duration": 625
+    },
+    {
+      "id": "T1yHgEo99bM",
+      "title": "S*xting In The Family Group Chat | Alex Quow | Stand Up Comedy",
+      "date": "2026-12-08",
+      "approximateDate": true,
+      "duration": 586
+    },
     {
       "id": "N_h3KbhbdeE",
       "title": "The Dangers of Being a 90s Kid | Brittany Lyseng | Stand Up Comedy Special",

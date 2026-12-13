@@ -2,9 +2,16 @@
   "slug": "storyblocks",
   "name": "storyblocks",
   "channelUrl": "https://www.youtube.com/@Storyblocks",
-  "collectedAt": "2026-12-06",
+  "collectedAt": "2026-12-13",
   "cutoff": "2024-09-01",
   "videos": [
+    {
+      "id": "HBa3fv184M0",
+      "title": "New to Storyblocks in November 2026: Conversational Search Updates & AI Video Editor Keyframes",
+      "date": "2026-12-09",
+      "approximateDate": true,
+      "duration": 123
+    },
     {
       "id": "Ec3dLdRtBQ0",
       "title": "How I pitch a short film before shooting a single frame",

@@ -2,9 +2,37 @@
   "slug": "vox",
   "name": "vox",
   "channelUrl": "https://www.youtube.com/@Vox",
-  "collectedAt": "2026-12-06",
+  "collectedAt": "2026-12-13",
   "cutoff": "2024-09-01",
   "videos": [
+    {
+      "id": "nhMIXoVRv5E",
+      "title": "What do we owe our parents? | The Gray Area",
+      "date": "2026-12-12",
+      "approximateDate": true,
+      "duration": 2952
+    },
+    {
+      "id": "tFHOzuW8Fio",
+      "title": "Vancouverism, explained",
+      "date": "2026-12-11",
+      "approximateDate": true,
+      "duration": 569
+    },
+    {
+      "id": "K4ebQeLcWLY",
+      "title": "\"How much money do you actually need?\" (ft Elizabeth Wilkins) | Best of Luck with Kyla Scanlon",
+      "date": "2026-12-09",
+      "approximateDate": true,
+      "duration": 3413
+    },
+    {
+      "id": "wFPjQ0QD6bw",
+      "title": "The spiritual and moral challenge of AI | The Gray Area",
+      "date": "2026-12-08",
+      "approximateDate": true,
+      "duration": 3087
+    },
     {
       "id": "NbvuDgxnTRg",
       "title": "Can the US ever regain global trust? | The Gray Area",

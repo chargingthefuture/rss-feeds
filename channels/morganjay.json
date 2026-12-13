@@ -2,9 +2,16 @@
   "slug": "morganjay",
   "name": "morganjay",
   "channelUrl": "https://www.youtube.com/@morganjay",
-  "collectedAt": "2026-12-06",
+  "collectedAt": "2026-12-13",
   "cutoff": "2024-09-01",
   "videos": [
+    {
+      "id": "45d6vOBljjM",
+      "title": "Brennan Lee Mulligan Becomes the Therapist (and Wins Mental Health) | MUSIC THERAPY WITH MORGAN JAY",
+      "date": "2026-12-10",
+      "approximateDate": true,
+      "duration": 1626
+    },
     {
       "id": "BGibDQ90xVE",
       "title": "Yung Gravy Gets “Diagnosed” With Inverted Main Character Syndrome | MUSIC THERAPY WITH MORGAN JAY",

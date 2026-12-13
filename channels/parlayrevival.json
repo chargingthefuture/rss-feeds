@@ -2,9 +2,16 @@
   "slug": "parlayrevival",
   "name": "parlayrevival",
   "channelUrl": "https://www.youtube.com/@ParlayRevival",
-  "collectedAt": "2026-12-06",
+  "collectedAt": "2026-12-13",
   "cutoff": "2024-10-01",
   "videos": [
+    {
+      "id": "yqV5ixnVXo4",
+      "title": "Surprising My Parents After Being Away For 2 years!!  - (Episode 394)",
+      "date": "2026-12-13",
+      "approximateDate": true,
+      "duration": 1382
+    },
     {
       "id": "tfYg6kxMwkA",
       "title": "We Are Taking A Break From Sailing... (Episode 393)",

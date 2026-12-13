@@ -2,9 +2,23 @@
   "slug": "doctorly",
   "name": "doctorly",
   "channelUrl": "https://www.youtube.com/@Doctorly",
-  "collectedAt": "2026-12-06",
+  "collectedAt": "2026-12-13",
   "cutoff": "2024-10-01",
   "videos": [
+    {
+      "id": "cJlDBObvpc8",
+      "title": "Scriptable Is LIVE! Prescription Skincare Built by Doctors, Designed for Results",
+      "date": "2026-12-11",
+      "approximateDate": true,
+      "duration": 108
+    },
+    {
+      "id": "Ks9GREUfVcg",
+      "title": "The TRUTH About Korean Skincare",
+      "date": "2026-12-10",
+      "approximateDate": true,
+      "duration": 1217
+    },
     {
       "id": "PBjfn2Dl3j0",
       "title": "Which Moisturizer WINS? CeraVe vs. La Roche-Posay vs. Vanicream",

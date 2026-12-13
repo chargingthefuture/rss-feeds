@@ -2,9 +2,16 @@
   "slug": "markbone",
   "name": "markbone",
   "channelUrl": "https://www.youtube.com/@markbone",
-  "collectedAt": "2026-12-06",
+  "collectedAt": "2026-12-13",
   "cutoff": "2024-09-01",
   "videos": [
+    {
+      "id": "cnryR8SDN18",
+      "title": "everyone is good at cinematography",
+      "date": "2026-12-09",
+      "approximateDate": true,
+      "duration": 923
+    },
     {
       "id": "ORHjtQGyaXs",
       "title": "buried alive on Mt Everest | Erich Roepke",

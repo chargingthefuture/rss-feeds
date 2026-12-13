@@ -2,9 +2,16 @@
   "slug": "dustinnickerson",
   "name": "dustinnickerson",
   "channelUrl": "https://www.youtube.com/@DustinNickerson",
-  "collectedAt": "2026-12-06",
+  "collectedAt": "2026-12-13",
   "cutoff": "2024-09-01",
   "videos": [
+    {
+      "id": "mviZQmR6qwQ",
+      "title": "I was MADE for San Diego | Dustin Nickerson Comedy",
+      "date": "2026-12-10",
+      "approximateDate": true,
+      "duration": 323
+    },
     {
       "id": "dVmwB1UQUSM",
       "title": "Dustin Nickerson: Is That Your Dad?! (FULL COMEDY SPECIAL)",

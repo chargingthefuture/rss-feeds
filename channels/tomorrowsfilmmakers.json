@@ -2,9 +2,16 @@
   "slug": "tomorrowsfilmmakers",
   "name": "tomorrowsfilmmakers",
   "channelUrl": "https://www.youtube.com/@TomorrowsFilmmakers",
-  "collectedAt": "2026-12-06",
+  "collectedAt": "2026-12-13",
   "cutoff": "2024-09-01",
   "videos": [
+    {
+      "id": "8qRIva5mxnc",
+      "title": "How To Film Yourself like a PRO",
+      "date": "2026-12-13",
+      "approximateDate": true,
+      "duration": 979
+    },
     {
       "id": "9645qxmMQ94",
       "title": "Master Capcut in 20 Minutes",

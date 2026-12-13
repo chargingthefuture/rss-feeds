@@ -2,9 +2,16 @@
   "slug": "redbullracing",
   "name": "redbullracing",
   "channelUrl": "https://www.youtube.com/@redbullracing",
-  "collectedAt": "2026-12-06",
+  "collectedAt": "2026-12-13",
   "cutoff": "2024-09-01",
   "videos": [
+    {
+      "id": "gxNRVF3-LQw",
+      "title": "A Thrilling Abu Dhabi GP Win for Max Verstappen! | Talking Bull",
+      "date": "2026-12-08",
+      "approximateDate": true,
+      "duration": 1617
+    },
     {
       "id": "gfrw5YoV6E4",
       "title": "Our Favourite Memory of Racing In Abu Dhabi... | Oracle Virtual Laps",
