@@ -2,9 +2,23 @@
   "slug": "clipchampcom",
   "name": "clipchampcom",
   "channelUrl": "https://www.youtube.com/@clipchampcom",
-  "collectedAt": "2026-12-06",
+  "collectedAt": "2026-12-13",
   "cutoff": "2024-09-01",
   "videos": [
+    {
+      "id": "by9aktomyLM",
+      "title": "Remove background noise from a video with AI | Clipchamp tutorial",
+      "date": "2026-12-11",
+      "approximateDate": true,
+      "duration": 120
+    },
+    {
+      "id": "pfs2WuqWIjs",
+      "title": "How to make a meet the team video using PowerPoint and Clipchamp",
+      "date": "2026-12-08",
+      "approximateDate": true,
+      "duration": 292
+    },
     {
       "id": "pe_VDDz7zDo",
       "title": "Clipchamp video editor crash course (2027) | How to edit videos like a pro",

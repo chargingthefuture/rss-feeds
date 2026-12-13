@@ -2,9 +2,16 @@
   "slug": "sailinglavagabonde",
   "name": "sailinglavagabonde",
   "channelUrl": "https://www.youtube.com/@SailingLaVagabonde",
-  "collectedAt": "2026-12-06",
+  "collectedAt": "2026-12-13",
   "cutoff": "2024-10-01",
   "videos": [
+    {
+      "id": "2j8AS8zUeug",
+      "title": "Goodbye for Now… Our Last Family Sail on La Vagabonde 💔",
+      "date": "2026-12-09",
+      "approximateDate": true,
+      "duration": 2257
+    },
     {
       "id": "NV_Yi0HVDhs",
       "title": "Cracking Into It! Our Dream Home Build Begins…",

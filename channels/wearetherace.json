@@ -2,9 +2,30 @@
   "slug": "wearetherace",
   "name": "wearetherace",
   "channelUrl": "https://www.youtube.com/@WeAreTheRace",
-  "collectedAt": "2026-12-06",
+  "collectedAt": "2026-12-13",
   "cutoff": "2024-09-01",
   "videos": [
+    {
+      "id": "yHucgy6MuHI",
+      "title": "Why Honda’s 2027 F1 engine is already in trouble",
+      "date": "2026-12-13",
+      "approximateDate": true,
+      "duration": 815
+    },
+    {
+      "id": "bzVJVSvLb8w",
+      "title": "First clues on how F1 2027 is shaping up",
+      "date": "2026-12-09",
+      "approximateDate": true,
+      "duration": 631
+    },
+    {
+      "id": "t_YWrhSt96k",
+      "title": "Why McLaren lost its $10million fight with Red Bull",
+      "date": "2026-12-08",
+      "approximateDate": true,
+      "duration": 609
+    },
     {
       "id": "d-FeMxD_3j0",
       "title": "How F1's new V8 rules are creating an engine customer silly season",

@@ -2,9 +2,16 @@
   "slug": "madfit",
   "name": "madfit",
   "channelUrl": "https://www.youtube.com/@MadFit",
-  "collectedAt": "2026-12-06",
+  "collectedAt": "2026-12-13",
   "cutoff": "2024-09-01",
   "videos": [
+    {
+      "id": "qKroywcyk8g",
+      "title": "25 MIN DAILY PREGNANCY STRETCH | Full Body Stretching Routine",
+      "date": "2026-12-10",
+      "approximateDate": true,
+      "duration": 1471
+    },
     {
       "id": "mLKq41p_Gmk",
       "title": "20 MIN FULL BODY DUMBBELL WORKOUT | Strength Training During Pregnancy",
