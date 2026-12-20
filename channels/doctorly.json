@@ -2,9 +2,37 @@
   "slug": "doctorly",
   "name": "doctorly",
   "channelUrl": "https://www.youtube.com/@Doctorly",
-  "collectedAt": "2026-12-06",
+  "collectedAt": "2026-12-20",
   "cutoff": "2024-10-01",
   "videos": [
+    {
+      "id": "EUYAYJR4vq8",
+      "title": "8 Skincare Favorites We REPLACED in 2026",
+      "date": "2026-12-18",
+      "approximateDate": true,
+      "duration": 720
+    },
+    {
+      "id": "z6NFwuVMX_0",
+      "title": "The World’s BEST Hydrogel Mask: Biodance vs. medicube",
+      "date": "2026-12-15",
+      "approximateDate": true,
+      "duration": 1113
+    },
+    {
+      "id": "cJlDBObvpc8",
+      "title": "Scriptable Is LIVE! Prescription Skincare Built by Doctors, Designed for Results",
+      "date": "2026-12-10",
+      "approximateDate": true,
+      "duration": 108
+    },
+    {
+      "id": "Ks9GREUfVcg",
+      "title": "The TRUTH About Korean Skincare",
+      "date": "2026-12-09",
+      "approximateDate": true,
+      "duration": 1217
+    },
     {
       "id": "PBjfn2Dl3j0",
       "title": "Which Moisturizer WINS? CeraVe vs. La Roche-Posay vs. Vanicream",

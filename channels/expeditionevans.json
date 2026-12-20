@@ -2,9 +2,16 @@
   "slug": "expeditionevans",
   "name": "expeditionevans",
   "channelUrl": "https://www.youtube.com/@ExpeditionEvans",
-  "collectedAt": "2026-12-06",
+  "collectedAt": "2026-12-20",
   "cutoff": "2024-10-01",
   "videos": [
+    {
+      "id": "uLdVfR7s3zo",
+      "title": "Things Have Been Hard | EE 180",
+      "date": "2026-12-08",
+      "approximateDate": true,
+      "duration": 557
+    },
     {
       "id": "r92XCg4JZUY",
       "title": "Latest in a Series of Fortunate Events (and sleepless nights) | EE 179",

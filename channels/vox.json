@@ -2,9 +2,79 @@
   "slug": "vox",
   "name": "vox",
   "channelUrl": "https://www.youtube.com/@Vox",
-  "collectedAt": "2026-12-06",
+  "collectedAt": "2026-12-20",
   "cutoff": "2024-09-01",
   "videos": [
+    {
+      "id": "jBKFYn5Ies0",
+      "title": "The rise of dark nutrition | The Gray Area",
+      "date": "2026-12-19",
+      "approximateDate": true,
+      "duration": 3897
+    },
+    {
+      "id": "VRtwUd0jwZA",
+      "title": "One state fixed gerrymandering. Here’s how.",
+      "date": "2026-12-18",
+      "approximateDate": true,
+      "duration": 771
+    },
+    {
+      "id": "XYDRMyo50eY",
+      "title": "Elizabeth Warren takes on the tech gods",
+      "date": "2026-12-17",
+      "approximateDate": true,
+      "duration": 1577
+    },
+    {
+      "id": "_XmkT6CEWUA",
+      "title": "Is a college degree still worth it? | Best of Luck with Kyla Scanlon",
+      "date": "2026-12-16",
+      "approximateDate": true,
+      "duration": 3627
+    },
+    {
+      "id": "ldmIpC5tqqw",
+      "title": "Why we’re so nostalgic for vintage Christmas lights",
+      "date": "2026-12-16",
+      "approximateDate": true,
+      "duration": 658
+    },
+    {
+      "id": "B_Z-1QjKLc4",
+      "title": "The real meaning in the fake world of GTA VI | The Gray Area",
+      "date": "2026-12-15",
+      "approximateDate": true,
+      "duration": 3892
+    },
+    {
+      "id": "nhMIXoVRv5E",
+      "title": "What do we owe our parents? | The Gray Area",
+      "date": "2026-12-12",
+      "approximateDate": true,
+      "duration": 2952
+    },
+    {
+      "id": "tFHOzuW8Fio",
+      "title": "Vancouverism, explained",
+      "date": "2026-12-11",
+      "approximateDate": true,
+      "duration": 569
+    },
+    {
+      "id": "K4ebQeLcWLY",
+      "title": "\"How much money do you actually need?\" (ft Elizabeth Wilkins) | Best of Luck with Kyla Scanlon",
+      "date": "2026-12-09",
+      "approximateDate": true,
+      "duration": 3413
+    },
+    {
+      "id": "wFPjQ0QD6bw",
+      "title": "The spiritual and moral challenge of AI | The Gray Area",
+      "date": "2026-12-08",
+      "approximateDate": true,
+      "duration": 3087
+    },
     {
       "id": "NbvuDgxnTRg",
       "title": "Can the US ever regain global trust? | The Gray Area",

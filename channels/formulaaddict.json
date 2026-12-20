@@ -2,9 +2,16 @@
   "slug": "formulaaddict",
   "name": "formulaaddict",
   "channelUrl": "https://www.youtube.com/@formulaaddict",
-  "collectedAt": "2026-12-06",
+  "collectedAt": "2026-12-20",
   "cutoff": "2024-09-01",
   "videos": [
+    {
+      "id": "0nBGTjdmCcE",
+      "title": "Why do companies sponsor F1?",
+      "date": "2026-12-19",
+      "approximateDate": true,
+      "duration": 861
+    },
     {
       "id": "qtHEFNJOiuE",
       "title": "What Went Wrong at Aston Martin?",

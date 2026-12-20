@@ -2,7 +2,7 @@
   "slug": "sebastiancomedy",
   "name": "sebastiancomedy",
   "channelUrl": "https://www.youtube.com/@sebastiancomedy",
-  "collectedAt": "2026-12-06",
+  "collectedAt": "2026-12-20",
   "cutoff": "2024-10-01",
   "titleFilter": {
     "include": "pete\\s+(&|and)\\s+sebastian",
@@ -10,6 +10,27 @@
     "minMinutes": 20
   },
   "videos": [
+    {
+      "id": "ENMwTMYrR7c",
+      "title": "We Got Company | Mario Carbone",
+      "date": "2026-12-18",
+      "approximateDate": true,
+      "duration": 3964
+    },
+    {
+      "id": "02uTL_hEwJc",
+      "title": "The Sebastian Maniscalco Show | I'm a 4 Star Patient",
+      "date": "2026-12-16",
+      "approximateDate": true,
+      "duration": 3916
+    },
+    {
+      "id": "Ca9lCVX7iX8",
+      "title": "The Sebastian Maniscalco Show | Pete’s Hitting The High Seas",
+      "date": "2026-12-09",
+      "approximateDate": true,
+      "duration": 3537
+    },
     {
       "id": "8pTHq-akOcE",
       "title": "Sebastian Maniscalco – Nobody Knows How to Travel (Stand-Up Compilation)",

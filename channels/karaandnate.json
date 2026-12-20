@@ -2,9 +2,16 @@
   "slug": "karaandnate",
   "name": "karaandnate",
   "channelUrl": "https://www.youtube.com/@KaraandNate",
-  "collectedAt": "2026-12-06",
+  "collectedAt": "2026-12-20",
   "cutoff": "2024-10-01",
   "videos": [
+    {
+      "id": "oe4ndCUJtr4",
+      "title": "We Paid $0 for a $10,000 Private Island (Seychelles Babymoon)",
+      "date": "2026-12-19",
+      "approximateDate": true,
+      "duration": 2768
+    },
     {
       "id": "S7UTU-INa-U",
       "title": "I Attempted the Taco Bell Ultra Marathon Challenge",
