@@ -2,9 +2,16 @@
   "slug": "sailingzatara",
   "name": "sailingzatara",
   "channelUrl": "https://www.youtube.com/@SailingZatara",
-  "collectedAt": "2026-12-06",
+  "collectedAt": "2026-12-20",
   "cutoff": "2024-10-01",
   "videos": [
+    {
+      "id": "a4YWEAeYV8w",
+      "title": "Our Last Update Before We Say Goodbye",
+      "date": "2026-12-18",
+      "approximateDate": true,
+      "duration": 654
+    },
     {
       "id": "rGQu1OlejHk",
       "title": "Doomsday Prepping & Off Grid Living (Keith Unfiltered)",

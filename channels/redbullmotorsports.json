@@ -2,9 +2,16 @@
   "slug": "redbullmotorsports",
   "name": "redbullmotorsports",
   "channelUrl": "https://www.youtube.com/@RedBullMotorsports",
-  "collectedAt": "2026-12-06",
+  "collectedAt": "2026-12-20",
   "cutoff": "2024-09-01",
   "videos": [
+    {
+      "id": "lFs7sXz_TsA",
+      "title": "F1 vs Formula E vs Dakar vs WRC | Ultimate Off-Road Challenge",
+      "date": "2026-12-17",
+      "approximateDate": true,
+      "duration": 915
+    },
     {
       "id": "AbdCDPMf2hs",
       "title": "Rally vs Dakar vs Supercross vs MX | Ridiculous Challenge Battle",

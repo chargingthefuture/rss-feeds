@@ -2,9 +2,58 @@
   "slug": "wired",
   "name": "wired",
   "channelUrl": "https://www.youtube.com/@WIRED",
-  "collectedAt": "2026-12-06",
+  "collectedAt": "2026-12-20",
   "cutoff": "2024-09-01",
   "videos": [
+    {
+      "id": "oXChD2e4Dmo",
+      "title": "Mathematician Fact Checks Math Slop",
+      "date": "2026-12-19",
+      "approximateDate": true,
+      "duration": 1830
+    },
+    {
+      "id": "DLW33R3wgZ4",
+      "title": "Amanda Seyfried Answers The Web's Most Searched Questions",
+      "date": "2026-12-18",
+      "approximateDate": true,
+      "duration": 499
+    },
+    {
+      "id": "JJMVmlauiqU",
+      "title": "Mathematician Answers Math Questions",
+      "date": "2026-12-16",
+      "approximateDate": true,
+      "duration": 1389
+    },
+    {
+      "id": "Jw0S_FzPZn8",
+      "title": "Professor Fact Checks Ancient Rome Slop",
+      "date": "2026-12-12",
+      "approximateDate": true,
+      "duration": 2276
+    },
+    {
+      "id": "q9B5MO-cqOo",
+      "title": "'Obsession' Director Curry Barker Answers The Web’s Most Searched Questions",
+      "date": "2026-12-11",
+      "approximateDate": true,
+      "duration": 444
+    },
+    {
+      "id": "rKwH5GKkvkU",
+      "title": "Alan Ritchson Answers The Internet’s Best Questions",
+      "date": "2026-12-10",
+      "approximateDate": true,
+      "duration": 577
+    },
+    {
+      "id": "UinjqyICyZ0",
+      "title": "Marine Biologist Answers Deep Sea Questions",
+      "date": "2026-12-09",
+      "approximateDate": true,
+      "duration": 1037
+    },
     {
       "id": "XVKQ_jcAY_M",
       "title": "Etiquette Expert Fact Checks AI Slop",

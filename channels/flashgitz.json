@@ -2,9 +2,23 @@
   "slug": "flashgitz",
   "name": "flashgitz",
   "channelUrl": "https://www.youtube.com/@Flashgitz",
-  "collectedAt": "2026-12-06",
+  "collectedAt": "2026-12-20",
   "cutoff": "2024-10-01",
   "videos": [
+    {
+      "id": "16MMUCSy2s0",
+      "title": "SPACE KING: The Psycho Warrior Who Stole Kingsmas",
+      "date": "2026-12-19",
+      "approximateDate": true,
+      "duration": 422
+    },
+    {
+      "id": "2dPu30bg8vE",
+      "title": "SPACE KING 6 - Boy Hunt",
+      "date": "2026-12-13",
+      "approximateDate": true,
+      "duration": 1754
+    },
     {
       "id": "0jWu3UTITOA",
       "title": "SPACE KING: Hatemonger's Rally",

@@ -2,9 +2,23 @@
   "slug": "sailinguma",
   "name": "sailinguma",
   "channelUrl": "https://www.youtube.com/@SailingUma",
-  "collectedAt": "2026-12-06",
+  "collectedAt": "2026-12-20",
   "cutoff": "2024-10-01",
   "videos": [
+    {
+      "id": "wsHdZIUo4AQ",
+      "title": "Our First Sail Didn't Go As Planned",
+      "date": "2026-12-14",
+      "approximateDate": true,
+      "duration": 2042
+    },
+    {
+      "id": "r9Wi6Pe1B6I",
+      "title": "Installing 2,000W of Solar With Zero Added Weight",
+      "date": "2026-12-07",
+      "approximateDate": true,
+      "duration": 1171
+    },
     {
       "id": "hFMzAX1ZioU",
       "title": "Leaving the Dock After 3 Years: Will Our Motors Overheat?",

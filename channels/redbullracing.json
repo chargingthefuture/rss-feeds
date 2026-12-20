@@ -2,9 +2,30 @@
   "slug": "redbullracing",
   "name": "redbullracing",
   "channelUrl": "https://www.youtube.com/@redbullracing",
-  "collectedAt": "2026-12-06",
+  "collectedAt": "2026-12-20",
   "cutoff": "2024-09-01",
   "videos": [
+    {
+      "id": "fsvg2SP3y8I",
+      "title": "What It Takes to Bring F1 to the Streets of Ireland | Carlyle",
+      "date": "2026-12-18",
+      "approximateDate": true,
+      "duration": 677
+    },
+    {
+      "id": "RWxZdO8uVJQ",
+      "title": "Max Verstappen and GianPiero Lambiase on the Talking Bull Podcast!",
+      "date": "2026-12-16",
+      "approximateDate": true,
+      "duration": 1228
+    },
+    {
+      "id": "gxNRVF3-LQw",
+      "title": "Talking Bull REACTS To Max Verstappen's Thrilling Abu Dhabi GP Win!",
+      "date": "2026-12-08",
+      "approximateDate": true,
+      "duration": 1617
+    },
     {
       "id": "gfrw5YoV6E4",
       "title": "Our Favourite Memory of Racing In Abu Dhabi... | Oracle Virtual Laps",

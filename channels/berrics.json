@@ -2,9 +2,16 @@
   "slug": "berrics",
   "name": "berrics",
   "channelUrl": "https://www.youtube.com/@berrics",
-  "collectedAt": "2026-12-06",
+  "collectedAt": "2026-12-20",
   "cutoff": "2024-09-01",
   "videos": [
+    {
+      "id": "Wf267e_tCmc",
+      "title": "Tyson Bowerbank joins the FP Footwear Team",
+      "date": "2026-12-17",
+      "approximateDate": true,
+      "duration": 148
+    },
     {
       "id": "ob9KMGlYPCM",
       "title": "\"14 days in LA\" with Hibiki Hattori",

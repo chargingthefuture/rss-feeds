@@ -2,9 +2,37 @@
   "slug": "storyblocks",
   "name": "storyblocks",
   "channelUrl": "https://www.youtube.com/@Storyblocks",
-  "collectedAt": "2026-12-06",
+  "collectedAt": "2026-12-20",
   "cutoff": "2024-09-01",
   "videos": [
+    {
+      "id": "Gvj97ruln6k",
+      "title": "Is this camera really good enough?",
+      "date": "2026-12-18",
+      "approximateDate": true,
+      "duration": 695
+    },
+    {
+      "id": "w61PJOObnhw",
+      "title": "How I designed an alien language for my sci-fi short",
+      "date": "2026-12-16",
+      "approximateDate": true,
+      "duration": 65
+    },
+    {
+      "id": "cTpdi2LsGSc",
+      "title": "How to quickly create mock interviews for pitches",
+      "date": "2026-12-15",
+      "approximateDate": true,
+      "duration": 65
+    },
+    {
+      "id": "HBa3fv184M0",
+      "title": "New to Storyblocks in November 2026: Conversational Search Updates & AI Video Editor Keyframes",
+      "date": "2026-12-09",
+      "approximateDate": true,
+      "duration": 123
+    },
     {
       "id": "Ec3dLdRtBQ0",
       "title": "How I pitch a short film before shooting a single frame",

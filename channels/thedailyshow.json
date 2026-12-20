@@ -2,9 +2,121 @@
   "slug": "thedailyshow",
   "name": "thedailyshow",
   "channelUrl": "https://www.youtube.com/@TheDailyShow",
-  "collectedAt": "2026-12-06",
+  "collectedAt": "2026-12-20",
   "cutoff": "2024-10-01",
   "videos": [
+    {
+      "id": "qkhuW9Xx9fc",
+      "title": "The Best of Desi Lydic at the Desk in 2026 | The Daily Show",
+      "date": "2026-12-19",
+      "approximateDate": true,
+      "duration": 1147
+    },
+    {
+      "id": "zDj2S5p1Zdg",
+      "title": "The Best of Ronny Chieng at the Desk in 2026 | The Daily Show",
+      "date": "2026-12-17",
+      "approximateDate": true,
+      "duration": 1130
+    },
+    {
+      "id": "hTTggLum6zU",
+      "title": "The Best F**king News Team Pieces Together Whatever the F**k 2026 Was | The Daily Show",
+      "date": "2026-12-15",
+      "approximateDate": true,
+      "duration": 2788
+    },
+    {
+      "id": "P-Ku8dZ9vpY",
+      "title": "Jon Stewart and The News Team on AOC's Senate Run, Lobster Salad-Gate & the AI Race | The Daily Show",
+      "date": "2026-12-13",
+      "approximateDate": true,
+      "duration": 2618
+    },
+    {
+      "id": "kmfaMnN2hiI",
+      "title": "Closed Strait, Open Hearts: This Christmas, Give Your Family the Gift of Luxury | The Daily Show",
+      "date": "2026-12-12",
+      "approximateDate": true,
+      "duration": 168
+    },
+    {
+      "id": "0itufpE3FXg",
+      "title": "Jim Morrison on Defying Death to Process Grief in “Everest: The Other Side” | The Daily Show",
+      "date": "2026-12-11",
+      "approximateDate": true,
+      "duration": 967
+    },
+    {
+      "id": "8xRXalELMMc",
+      "title": "Honorary FBI Agent Trump Hosts a Hanukkah Party & Kosta Tackles Lobster Salad-Gate | The Daily Show",
+      "date": "2026-12-11",
+      "approximateDate": true,
+      "duration": 728
+    },
+    {
+      "id": "QiG675JihkI",
+      "title": "Luxury Advent Calendars & Illiterate AI Toys? Lewis Black on Crappy Holiday Gifts | The Daily Show",
+      "date": "2026-12-11",
+      "approximateDate": true,
+      "duration": 371
+    },
+    {
+      "id": "-txeHOqo4_Y",
+      "title": "The Michael Jordan of Math Terence Tao on AI, Encryption & Letting Kids Fail | The Daily Show",
+      "date": "2026-12-10",
+      "approximateDate": true,
+      "duration": 1437
+    },
+    {
+      "id": "c3D3imklqdQ",
+      "title": "Government Watchlist: Grace Kuhlenschmidt Reviews Team Trump’s Must-See TV | The Daily Show",
+      "date": "2026-12-10",
+      "approximateDate": true,
+      "duration": 375
+    },
+    {
+      "id": "lcw8erRv3U4",
+      "title": "A Bathroomless Ballroom, Rising Interest Rates & Random S**t Called “John Wayne” | The Daily Show",
+      "date": "2026-12-10",
+      "approximateDate": true,
+      "duration": 673
+    },
+    {
+      "id": "_Z7bidue5QM",
+      "title": "AOC Wants a Senate Seat, Trump Wants a Nobel & Paul Anka Wants His Song Title Back | The Daily Show",
+      "date": "2026-12-09",
+      "approximateDate": true,
+      "duration": 503
+    },
+    {
+      "id": "Xs3HaWTtw3c",
+      "title": "Stephen Root Finds the Fun in Florida from GTA VI to “It’s Florida, Man.” | The Daily Show",
+      "date": "2026-12-09",
+      "approximateDate": true,
+      "duration": 548
+    },
+    {
+      "id": "Nrv88V8p9XQ",
+      "title": "Jon Stewart on Jensen Huang's Evasive Testimony & Chuck Schumer’s Teary Farewell | The Daily Show",
+      "date": "2026-12-08",
+      "approximateDate": true,
+      "duration": 1647
+    },
+    {
+      "id": "sFe3Ws1Jhys",
+      "title": "Desi Lydic & Grace Kuhlenschmidt Celebrate 30 F**king Years of TDS in the Field | The Daily Show",
+      "date": "2026-12-08",
+      "approximateDate": true,
+      "duration": 2438
+    },
+    {
+      "id": "YUJCuBx9g94",
+      "title": "Meredith Whittaker on Privacy & Challenging the Inevitability of AI | The Daily Show",
+      "date": "2026-12-08",
+      "approximateDate": true,
+      "duration": 1322
+    },
     {
       "id": "SZBXuCEclp0",
       "title": "Jon Stewart and The News Team on Schumer's Re-Election & Huang's Senate Grilling | The Daily Show",

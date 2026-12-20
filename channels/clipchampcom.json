@@ -2,9 +2,37 @@
   "slug": "clipchampcom",
   "name": "clipchampcom",
   "channelUrl": "https://www.youtube.com/@clipchampcom",
-  "collectedAt": "2026-12-06",
+  "collectedAt": "2026-12-20",
   "cutoff": "2024-09-01",
   "videos": [
+    {
+      "id": "Seb6F_TRunM",
+      "title": "How to make a photo slideshow in Microsoft PowerPoint",
+      "date": "2026-12-17",
+      "approximateDate": true,
+      "duration": 53
+    },
+    {
+      "id": "-p3U8AItNcE",
+      "title": "How to create a Gantt chart in Microsoft Excel (free template)",
+      "date": "2026-12-16",
+      "approximateDate": true,
+      "duration": 72
+    },
+    {
+      "id": "by9aktomyLM",
+      "title": "Remove background noise from a video with AI | Clipchamp tutorial",
+      "date": "2026-12-10",
+      "approximateDate": true,
+      "duration": 120
+    },
+    {
+      "id": "pfs2WuqWIjs",
+      "title": "How to turn PowerPoint slides into a meet the team video",
+      "date": "2026-12-07",
+      "approximateDate": true,
+      "duration": 292
+    },
     {
       "id": "pe_VDDz7zDo",
       "title": "Clipchamp video editor crash course (2027) | How to edit videos like a pro",
