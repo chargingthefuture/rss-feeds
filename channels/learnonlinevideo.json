@@ -2,9 +2,16 @@
   "slug": "learnonlinevideo",
   "name": "learnonlinevideo",
   "channelUrl": "https://www.youtube.com/@LearnOnlineVideo",
-  "collectedAt": "2026-12-06",
+  "collectedAt": "2026-12-27",
   "cutoff": "2024-09-01",
   "videos": [
+    {
+      "id": "VrJabCm8Er8",
+      "title": "I Built the Ultimate YouTube Studio – Here's What's Inside",
+      "date": "2026-12-24",
+      "approximateDate": true,
+      "duration": 1591
+    },
     {
       "id": "YOGB0I1u8FU",
       "title": "Most People Film 360 Travel Videos Wrong… Do This Instead",

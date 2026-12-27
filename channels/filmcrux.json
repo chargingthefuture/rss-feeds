@@ -2,9 +2,16 @@
   "slug": "filmcrux",
   "name": "filmcrux",
   "channelUrl": "https://www.youtube.com/@FILMCRUX",
-  "collectedAt": "2026-12-06",
+  "collectedAt": "2026-12-27",
   "cutoff": "2024-09-01",
   "videos": [
+    {
+      "id": "NcXY2067YEg",
+      "title": "We Made a History Documentary of AI War Games (Kling 4.5 Preview)",
+      "date": "2026-12-22",
+      "approximateDate": true,
+      "duration": 303
+    },
     {
       "id": "Z7hmXj8PxA4",
       "title": "Mindblowing New Tools for Filmmakers",

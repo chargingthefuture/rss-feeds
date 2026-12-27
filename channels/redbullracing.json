@@ -2,9 +2,44 @@
   "slug": "redbullracing",
   "name": "redbullracing",
   "channelUrl": "https://www.youtube.com/@redbullracing",
-  "collectedAt": "2026-12-06",
+  "collectedAt": "2026-12-27",
   "cutoff": "2024-09-01",
   "videos": [
+    {
+      "id": "OaVdy5R9zHs",
+      "title": "Can Max and Isack Read Each Other's Minds?! | 2026 Festive Special",
+      "date": "2026-12-26",
+      "approximateDate": true,
+      "duration": 214
+    },
+    {
+      "id": "0BbxVn6tNM8",
+      "title": "How Did Max Win From P10 in Hungary?! | Fasterclass",
+      "date": "2026-12-22",
+      "approximateDate": true,
+      "duration": 756
+    },
+    {
+      "id": "fsvg2SP3y8I",
+      "title": "What It Takes to Bring F1 to the Streets of Ireland | Carlyle",
+      "date": "2026-12-19",
+      "approximateDate": true,
+      "duration": 677
+    },
+    {
+      "id": "RWxZdO8uVJQ",
+      "title": "Max Verstappen and GianPiero Lambiase on the Talking Bull Podcast!",
+      "date": "2026-12-17",
+      "approximateDate": true,
+      "duration": 1228
+    },
+    {
+      "id": "gxNRVF3-LQw",
+      "title": "Talking Bull REACTS To Max Verstappen's Thrilling Abu Dhabi GP Win!",
+      "date": "2026-12-14",
+      "approximateDate": true,
+      "duration": 1617
+    },
     {
       "id": "gfrw5YoV6E4",
       "title": "Our Favourite Memory of Racing In Abu Dhabi... | Oracle Virtual Laps",

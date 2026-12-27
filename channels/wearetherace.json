@@ -2,9 +2,72 @@
   "slug": "wearetherace",
   "name": "wearetherace",
   "channelUrl": "https://www.youtube.com/@WeAreTheRace",
-  "collectedAt": "2026-12-06",
+  "collectedAt": "2026-12-27",
   "cutoff": "2024-09-01",
   "videos": [
+    {
+      "id": "hZrGD2_Sm7g",
+      "title": "What's really behind Haas’s multi-million dollar problem",
+      "date": "2026-12-27",
+      "approximateDate": true,
+      "duration": 483
+    },
+    {
+      "id": "ux3LIM5l8wU",
+      "title": "What went wrong for Oscar Piastri",
+      "date": "2026-12-24",
+      "approximateDate": true,
+      "duration": 488
+    },
+    {
+      "id": "eG6nPN0KSr8",
+      "title": "Why Colton Herta’s five-year F1 chase failed miserably",
+      "date": "2026-12-20",
+      "approximateDate": true,
+      "duration": 638
+    },
+    {
+      "id": "0XSoSORqDXI",
+      "title": "What we learned about Ferrari’s F1 team boss search",
+      "date": "2026-12-18",
+      "approximateDate": true,
+      "duration": 503
+    },
+    {
+      "id": "pkXG4Og52oI",
+      "title": "Every 2026 F1 driver ranked worst to best",
+      "date": "2026-12-17",
+      "approximateDate": true,
+      "duration": 1141
+    },
+    {
+      "id": "PyTJIcGT1aA",
+      "title": "What next for Ferrari after shock F1 team boss exit",
+      "date": "2026-12-16",
+      "approximateDate": true,
+      "duration": 725
+    },
+    {
+      "id": "bzVJVSvLb8w",
+      "title": "First clues on how F1 2027 is shaping up",
+      "date": "2026-12-14",
+      "approximateDate": true,
+      "duration": 631
+    },
+    {
+      "id": "t_YWrhSt96k",
+      "title": "Why McLaren lost its $10million fight with Red Bull",
+      "date": "2026-12-14",
+      "approximateDate": true,
+      "duration": 609
+    },
+    {
+      "id": "yHucgy6MuHI",
+      "title": "Why Honda’s 2027 F1 engine is already in trouble",
+      "date": "2026-12-14",
+      "approximateDate": true,
+      "duration": 815
+    },
     {
       "id": "d-FeMxD_3j0",
       "title": "How F1's new V8 rules are creating an engine customer silly season",

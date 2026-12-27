@@ -2,9 +2,16 @@
   "slug": "mrpaulxavier",
   "name": "mrpaulxavier",
   "channelUrl": "https://www.youtube.com/@MrPaulXavier",
-  "collectedAt": "2026-12-06",
+  "collectedAt": "2026-12-27",
   "cutoff": "2024-09-01",
   "videos": [
+    {
+      "id": "ILkGrlMYBSU",
+      "title": "How to Edit YouTube Videos on Your Phone (Start to Finish)",
+      "date": "2026-12-25",
+      "approximateDate": true,
+      "duration": 1171
+    },
     {
       "id": "IgUrO3z4V6w",
       "title": "How to Make AI Edit Your Videos in Instagram Edits (FREE)",

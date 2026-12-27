@@ -2,9 +2,16 @@
   "slug": "redbullbike",
   "name": "redbullbike",
   "channelUrl": "https://www.youtube.com/@RedBullBike",
-  "collectedAt": "2026-12-06",
+  "collectedAt": "2026-12-27",
   "cutoff": "2024-09-01",
   "videos": [
+    {
+      "id": "iTdg91j0QAs",
+      "title": "POV: Brage Vestavik’s Most Creative Line Yet",
+      "date": "2026-12-23",
+      "approximateDate": true,
+      "duration": 172
+    },
     {
       "id": "8eX8e73GZ6U",
       "title": "POV: WINNING the Toughest Race in MTB | Red Bull Hardline BC",

@@ -2,9 +2,23 @@
   "slug": "parlayrevival",
   "name": "parlayrevival",
   "channelUrl": "https://www.youtube.com/@ParlayRevival",
-  "collectedAt": "2026-12-06",
+  "collectedAt": "2026-12-27",
   "cutoff": "2024-10-01",
   "videos": [
+    {
+      "id": "__iDWolpLxA",
+      "title": "How We Bought This Wrecked Catamaran for $150,000... - (Episode 395)",
+      "date": "2026-12-22",
+      "approximateDate": true,
+      "duration": 1427
+    },
+    {
+      "id": "yqV5ixnVXo4",
+      "title": "Surprising My Parents After Being Away For 2 years!!  - (Episode 394)",
+      "date": "2026-12-15",
+      "approximateDate": true,
+      "duration": 1382
+    },
     {
       "id": "tfYg6kxMwkA",
       "title": "We Are Taking A Break From Sailing... (Episode 393)",

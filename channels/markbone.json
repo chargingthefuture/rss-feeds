@@ -2,9 +2,23 @@
   "slug": "markbone",
   "name": "markbone",
   "channelUrl": "https://www.youtube.com/@markbone",
-  "collectedAt": "2026-12-06",
+  "collectedAt": "2026-12-27",
   "cutoff": "2024-09-01",
   "videos": [
+    {
+      "id": "-182bkFYXHw",
+      "title": "ai bros have less fun",
+      "date": "2026-12-25",
+      "approximateDate": true,
+      "duration": 904
+    },
+    {
+      "id": "cnryR8SDN18",
+      "title": "everyone is good at cinematography",
+      "date": "2026-12-14",
+      "approximateDate": true,
+      "duration": 923
+    },
     {
       "id": "ORHjtQGyaXs",
       "title": "buried alive on Mt Everest | Erich Roepke",
