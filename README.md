@@ -22,7 +22,7 @@ it is the same text the site's front page shows.
 ## Channels
 
 <!-- channels:start -->
-69 channels. Written from `channels/` by `pnpm readme`; do not edit by hand.
+70 channels. Written from `channels/` by `pnpm readme`; do not edit by hand.
 
 | Slug | Channel | Feed cut before | On /watch/ | Feed |
 |---|---|---|---|---|
@@ -57,6 +57,7 @@ it is the same text the site's front page shows.
 | `joey-helms` | https://www.youtube.com/@Joey_Helms | 2026-11-29 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/joey-helms.xml |
 | `jumpropedudes` | https://www.youtube.com/@JumpRopeDudes | 2024-09-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/jumpropedudes.xml |
 | `karaandnate` | https://www.youtube.com/@KaraandNate | 2024-10-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/karaandnate.xml |
+| `krisskyle` | https://www.youtube.com/@KrissKyle | 2024-09-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/krisskyle.xml |
 | `lastweektonight` | https://www.youtube.com/@LastWeekTonight | 2024-10-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/lastweektonight.xml |
 | `learnonlinevideo` | https://www.youtube.com/@LearnOnlineVideo | 2024-09-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/learnonlinevideo.xml |
 | `madfit` | https://www.youtube.com/@MadFit | 2024-09-01 | yes | https://chargingthefuture.github.io/rss-feeds/youtube/madfit.xml |
